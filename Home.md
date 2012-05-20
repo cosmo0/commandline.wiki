@@ -8,9 +8,8 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 The command line input, read from the standard entry point as string array, is then pushed in an instance of a custom type decorated with library attributes. You just create this class with one field for each option value you want to make persistent (and a special field for non-option values). Rules about command line options are engraved in your custom type from library attributes.
 
 ## Consuming The Code
-* Source inclusion: the project is entirely written in C# and is also thought to be included in another (C#) project.
-* Referencing: anyway you can reference the library as binary DLL file, consuming it from any .NET language.
-Depending on your IDE, it's possible to take advantage of documentation comments attached to any publicly visible member.
+* **Source inclusion.** The project is entirely written in C# and is also thought to be included in another (C#) project.
+* **Referencing.** Anyway you can reference the library as binary DLL file, consuming it from any .NET language.
 
 ## Reason To Use
 1. Remove from each application the code specific for command line parsing.
