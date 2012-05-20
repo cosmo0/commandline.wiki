@@ -74,7 +74,7 @@ Now just invoke the parsing method and you're done!
 var options = new Options();
 if (CommandLineParser.Default.ParseArguments(args, options))
 {
-    // consume Options type fields
+    // consume Options instance properties
     if (options.Verbose)
     {
         Console.WriteLine(options.InputFile);
