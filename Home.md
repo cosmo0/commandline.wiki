@@ -1,16 +1,18 @@
 The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line arguments and related tasks. It allows you to display an help screen with an high degree of customization and a simple way to report syntax errors to the user. Everything that is boring and repetitive to be programmed stands up on library shoulders, letting you concentrate yourself on core logic. **The search for the command line parser for your application is over, with this library you got a solid parsing API constantly updated since 2005.**
 
-# At glance
+## At glance
 * Library available via NuGet: ``Install-Package CommandLine``.
 * One line parsing using default singleton: ``CommandLineParser.Default.ParseArguments(...)``.
 
-# Overview
+## Overview
 The command line input, read from the standard entry point as string array, is then pushed in an instance of a custom type decorated with library attributes. You just create this class with one field for each option value you want to make persistent (and a special field for non-option values). Rules about command line options are engraved in your custom type from library attributes.
 
-# Consuming The Code
-The project is entirely written in C# and is also thought to be included in another (C#) project. Anyway you can reference the library as binary DLL file, consuming it from any .NET language. Depending on your IDE, it's possible to take advantage of documentation comments attached to any publicly visible member.
+## Consuming The Code
+* Source inclusion: the project is entirely written in C# and is also thought to be included in another (C#) project.
+* Referencing: anyway you can reference the library as binary DLL file, consuming it from any .NET language.
+Depending on your IDE, it's possible to take advantage of documentation comments attached to any publicly visible member.
 
-# Reason To Use
+## Reason To Use
 1. Remove from each application the code specific for command line parsing.
 2. Promote code reuse through a consistent, clear and easy to use API.
 3. The API is lightweight, has no external dependencies and is easy to integrate within an application.
