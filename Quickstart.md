@@ -12,4 +12,13 @@ $ cd to/your/project/folder
 $ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/CommandLine.cs
 $ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/CommandLineText.cs
 ```
+
+If you download binary package from CodePlex, add a reference to CommandLine.dll using your preferred development environment.
+Let your code view library's public types.
+
+```csharp
+using CommandLine;
+using CommandLine.Text; // if you want text formatting helpers (recommended)
+```
+
 [WORK IN PROGRESS]
