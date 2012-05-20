@@ -21,4 +21,61 @@ using CommandLine;
 using CommandLine.Text; // if you want text formatting helpers (recommended)
 ```
 
-[WORK IN PROGRESS]
+## Type For Parsing Target
+
+Add a new class to your project. You could name it Options (or as you like more).
+
+```csharp
+class Options
+{
+  [Option("i", "input", Required = true, HelpText = "Input file to read.")]
+  public string InputFile { get; set; }
+
+  [Option(null, "lenght", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
+  public int MaximumLenght { get; set; };
+
+  [Option("v", null, HelpText = "Print details during execution.")]
+  public bool Verbose { get; set; };
+
+  [HelpOption]
+  public string GetUsage()
+  {
+    // this without using CommandLine.Text
+    var usage = new StringBuilder();
+    usage.AppendLine("Quickstart Application 1.0");
+    usage.AppendLine("Read user manual for usage instructions...");
+    return usage.ToString();
+  }
+}
+```
+
+An instance of this class will contain command line arguments read from **args[]** array of the application's entry point.
+
+Parsing rules are defined from various option attributes. According to this example following command line samples are allowed:
+
+```
+QuickstartApp -iMyData.bin --lenght=150
+
+QuickstartApp -i MyData.bin -v
+
+QuickstartApp -viMyData.bin --lenght 150
+```
+
+## Parse Command Line
+
+Now just invoke the parsing method and you're done!
+
+```csharp
+var options = new Options();
+if (CommandLineParser.Default.ParseArguments(args, options))
+{
+    // consume Options type fields
+    if (options.Verbose)
+    {
+        Console.WriteLine(options.InputFile);
+        Console.WriteLine(options.MaximumLenght);
+    }
+    else
+        Console.WriteLine("working ...");
+}
+```
