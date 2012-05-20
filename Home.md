@@ -22,4 +22,4 @@ The command line input, read from the standard entry point as string array, is t
 8. Warp speed start with [templates](https://github.com/gsscoder/commandline/tree/master/src/templates).
 
 ## Read More
-[Quickstart](Quickstart)
+[Quickstart](wiki/Quickstart)
