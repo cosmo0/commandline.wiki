@@ -3,7 +3,9 @@ The instructions contained here will help you to use Command Line Parser Library
 ## Get It
 Create a Console Application with Visual Studio and write this command at Package Manager Console:
 
-```PM> Install-Package CommandLine```
+```
+PM> Install-Package CommandLine
+```
 
 If you prefer source inclusion (as I recommend), follow these steps to get only required sources:
 
@@ -15,7 +17,9 @@ $ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/Command
 
 To get all project tree:
 
-```$ git clone https://github.com/gsscoder/commandline.git CommandLine```
+```
+$ git clone https://github.com/gsscoder/commandline.git CommandLine
+```
 
 If you've downloaded the binary package from CodePlex, add a reference to CommandLine.dll binary using your preferred development environment.
 
