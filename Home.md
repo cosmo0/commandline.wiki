@@ -5,7 +5,7 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 * One line parsing using default singleton: ``CommandLineParser.Default.ParseArguments(...)``.
 
 ## Overview
-The command line input, read from the standard entry point as string array, is then pushed in an instance of a custom type decorated with library attributes (see [mock objects](https://github.com/gsscoder/commandline/tree/master/src/tests/Mocks) of test project as reference). You just create this class with one field for each option value you want to make persistent (and a special field for non-option values). Rules about command line options are engraved in your custom type from library attributes.
+The command line input, read from the standard entry point as string array, is then pushed in an instance of a custom type decorated with library attributes (see [mock objects](https://github.com/gsscoder/commandline/tree/master/src/tests/Mocks) from test project as reference). You just create this class with one field for each option value you want to make persistent (and a special field for non-option values). Rules about command line options are engraved in your custom type from library attributes.
 
 ## Consuming The Code
 * **Source inclusion.** The project is entirely written in C# and is also thought to be included in another (C#) project.
@@ -20,3 +20,6 @@ The command line input, read from the standard entry point as string array, is t
 6. This project has also grown through the interaction of enthusiastic users and from constructive criticism.
 7. Comments and various types of communication are taken seriously by the author.
 8. Warp speed start with [templates](https://github.com/gsscoder/commandline/tree/master/src/templates).
+
+## Read More
+Quickstart
