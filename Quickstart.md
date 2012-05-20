@@ -13,8 +13,13 @@ $ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/Command
 $ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/CommandLineText.cs
 ```
 
-If you download binary package from CodePlex, add a reference to CommandLine.dll using your preferred development environment.
-Let your code view library's public types.
+To get all project tree:
+
+``$ git clone https://github.com/gsscoder/commandline.git CommandLine``
+
+If you've downloaded the binary package from CodePlex, add a reference to CommandLine.dll binary using your preferred development environment.
+
+Now let your code view library's public types:
 
 ```csharp
 using CommandLine;
