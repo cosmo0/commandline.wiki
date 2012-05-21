@@ -12,6 +12,28 @@ class Options
 }
 ```
 
-Everything passed to ``-p`` or ``--person-to-great`` option will be loaded into ``Options::PersonToGreat`` instance property. This option is not required (default ``Required = false``) ...
+Everything passed to ``-p`` or ``--person-to-great`` option will be loaded into ``Options::PersonToGreat`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
+
+Both ``app -p Jhonny`` and app ``--person-to-great Jhonny`` will be accepted.
+
+You can map without problems also enum and nullable values:
+
+```csharp
+enum GreetType
+{
+  Hello,
+  Bye
+  Regards
+}
+
+class Options
+{
+  [Option("g", "greet-type")]
+  public GreetType SpecifiedGreetType { get; set; }
+
+  [Option("t", "times-to-greet")]
+  public int? TimesToGreet { get; set; }
+}
+```
 
 [to complete...]
