@@ -2,7 +2,7 @@
 You can map almost any data type to command line option.
 
 ## Scalars
-Scalar values are mapped using OptionAttribute type. Let's define a string option.
+Scalar values are mapped using **OptionAttribute** type. Let's define a string option.
 
 ```csharp
 class Options
@@ -39,6 +39,21 @@ class Options
 When specifying enum values, you don't need to respect case. Both ``app -g bye`` and ``app --greet-type REGARDS`` are allowed.
 
 ## Arrays
-To map an array you need to use OptionArrayAttribute type as in following sample:
+To map an array you need to use **OptionArrayAttribute** type as in following sample:
 
-[to be continued...]
+```csharp
+class Options
+{
+  [OptionArray("v", "values", DefaultValue=new double[] {.1, .2, .3})]
+  public double[] Temperatures { get; set; }
+}
+```
+
+You can even specify a default when working with array. All values specified after an OptionArray will be loaded into the array.
+
+```
+$ app -v 1.9 2.3 5.3 12.4 9.1334
+$ app --values 192.9 .3 1.23 .324 3.3323
+```
+
+The parser is culture-sensitive. If you like to subordinate the parsing process to particular culture, just change the current thread culture.
