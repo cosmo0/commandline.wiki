@@ -23,3 +23,4 @@ The command line input, read from the standard entry point as string array, is t
 
 ## Read More
 [Quickstart](wiki/Quickstart)
+[Mapping Properties To Options](wiki/Mapping-Properties-To-Options)
