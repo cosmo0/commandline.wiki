@@ -94,4 +94,10 @@ class Options
 }
 ```
 
-[TO BE CONTINUED...]
+Typing the following at command line:
+
+```
+$ app -p Someone Chair Table Pen
+```
+
+the parser will collect the string "Someone" in ``Options::PersonToGreat`` and other values ("Chair", "Table" and "Pen") in ``Options::OtherStuff``.
