@@ -56,4 +56,9 @@ $ app -v 1.9 2.3 5.3 12.4 9.1334
 $ app --values 192.9 .3 1.23 .324 3.3323
 ```
 
-The parser is culture-sensitive. If you like to subordinate the parsing process to particular culture, just change the current thread culture.
+The parser is culture-sensitive. If you like to subordinate the parsing process to particular culture, just change the current thread culture:
+
+```csharp
+Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
+```
+
