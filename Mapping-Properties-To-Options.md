@@ -39,4 +39,6 @@ class Options
 When specifying enum values, you don't need to respect case. Both ``app -g bye`` and ``app --greet-type REGARDS`` are allowed.
 
 ## Arrays
-[to complete...]
+To map an array you need to use OptionArrayAttribute type as in following sample:
+
+[to be continued...]
