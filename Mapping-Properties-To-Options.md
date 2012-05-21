@@ -62,4 +62,23 @@ The parser is culture-sensitive. If you like to subordinate the parsing process 
 Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
 ```
 
+## Lists
+The **OptionListAttribute** allows you to explicitly manage a list of strings from command line. The following target class:
+
+```csharp
+class Options
+{
+  [OptionList("t", "tags")]
+  public IList<string> Tags { get; set; }
+}
+```
+
+will let accept a command line like these ones:
+
+```
+$ app -t csharp:vbnet:cpp
+$ app -tpython:ruby
+$ app --tags nodejs:sinatra:nancyfx:fubumvc
+```
+
 [TO BE CONTINUED...]
