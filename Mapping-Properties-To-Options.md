@@ -81,4 +81,17 @@ $ app -tpython:ruby
 $ app --tags nodejs:sinatra:nancyfx:fubumvc
 ```
 
+Lists are also used for capture all values not parsed as options. This job is done by **ValueListAttribute**.
+
+```csharp
+class Options
+{
+  [Option("p", "person-to-greet", DefaultValue="World")]
+  public string PersonToGreet { get; set; }
+
+  [ValueList(typeof(List<string>), MaximumElements = 2)]
+  public IList<string> OtherStuff { get; set; };
+}
+```
+
 [TO BE CONTINUED...]
