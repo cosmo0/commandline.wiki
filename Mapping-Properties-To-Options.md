@@ -1,7 +1,7 @@
 # Mapping Properties to Options
 You can map almost any data type to command line option.
 
-## Scalar
+## Scalars
 Scalar values are mapped using OptionAttribute type. Let's define a string option.
 
 ```csharp
@@ -22,7 +22,7 @@ You can map without problems also enum and nullable values:
 enum GreetType
 {
   Hello,
-  Bye
+  Bye,
   Regards
 }
 
@@ -36,4 +36,7 @@ class Options
 }
 ```
 
+When specifying enum values, you don't need to respect case. Both ``app -g bye`` and ``app --greet-type REGARDS`` are allowed.
+
+## Arrays
 [to complete...]
