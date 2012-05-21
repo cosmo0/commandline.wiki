@@ -14,7 +14,7 @@ class Options
 
 Everything passed to ``-p`` or ``--person-to-great`` option will be loaded into ``Options::PersonToGreat`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
 
-Both ``app -p Jhonny`` and app ``--person-to-great Jhonny`` will be accepted.
+Both ``app -p Jhonny`` and ``app --person-to-great Jhonny`` will be accepted.
 
 You can map without problems also enum and nullable values:
 
