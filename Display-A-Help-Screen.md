@@ -37,7 +37,7 @@ class Options
       AddDashesToOption = true
     };
     help.AddPreOptionsLine("<<license details here.>>");
-    help.AddPreOptionsLine("Usage: CSharpTemplate -tSomeText --numeric 2012 -b");
+    help.AddPreOptionsLine("Usage: app -pSomeone");
     help.AddOptions(this);
     return help;
   }
