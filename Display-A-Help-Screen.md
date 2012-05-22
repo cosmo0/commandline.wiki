@@ -47,4 +47,5 @@ class Options
 In this example the method creates an HelpText instance, it uses secondary helper types to specify heading and copyright informations and sets some preferences.
 
 Then it simply add text as a StringBuilder and with a single call (**AddOptions**) renders the options block. Every option attribute (except ValueList) inherits from BaseOptionAttribute and this type has a property named **HelpText**. And precisely the value of this property is used by **AddOptions** method.
+
 [TO BE COMPLETED...]
