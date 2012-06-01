@@ -127,4 +127,10 @@ As first thing define attributes (usually in Properties/AssemblyInfo.cs):
     "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
 ```
 
-[TO BE CONTINUED...]
+Now inside **Options::GetUsage** method just make this call:
+
+```csharp
+return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErrorsHandler(this, current));
+```
+
+As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
