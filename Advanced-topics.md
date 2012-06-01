@@ -20,7 +20,7 @@ $ app -v 10,4
 
 the parsing process will fail.
 
-If you want that parsing subdues to a particular culture set it before calling **ParseArguments**:
+If you want that parsing occurs with a particular culture, just set desired **CultureInfo** before calling **ParseArguments**:
 
 ```csharp
 Thread.CurrentThread.CurrentCulture = new CultureInfo("it-IT");
