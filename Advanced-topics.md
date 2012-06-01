@@ -1,5 +1,6 @@
 ## Multi-Culture Support
 The parser is culture-aware. The the **args[]** array passed to **ParseArguments** is a string array, so when the parser loads data into target instance every string undergoes a conversion.
+
 The conversion subdues to current thread culture.
 
 Now suppose you define a target class like this:
@@ -19,6 +20,10 @@ $ app -v 10,4
 
 the parsing process will fail.
 
-To force parsing 
+If you want that parsing subdues to a particular culture set it before calling **ParseArguments**:
+
+```csharp
+Thread.CurrentThread.CurrentCulture = new CultureInfo("it-IT");
+```
 
 [TO BE CONTINUED...]
