@@ -57,6 +57,31 @@ class Options : CommandLineOptionsBase
 }
 ```
 
-This will let you 
+This will let you access the protected member LastPostParsingState, defined as follows.
 
+```csharp
+public sealed class PostParsingState
+{
+  public List<ParsingError> Errors { get; }
+}
+
+public class ParsingError
+{
+  public BadOptionInfo BadOption { get; }
+
+  public bool ViolatesRequired { get; }
+
+  public bool ViolatesFormat { get; }
+
+  public bool ViolatesMutualExclusiveness { get; }
+}
+
+public sealed class BadOptionInfo
+{
+  public string ShortName { get; }
+
+  public string LongName { get; }
+}
+
+``
 [TO BE CONTINUED...]
