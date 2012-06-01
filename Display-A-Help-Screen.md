@@ -48,4 +48,15 @@ In this example the method creates an HelpText instance, it uses secondary helpe
 
 Then it simply add text as a StringBuilder and with a single call (**AddOptions**) renders the options block. Every option attribute (except **ValueList**) inherits from BaseOptionAttribute and this type has a property named **HelpText**. And precisely the value of this property is used by **AddOptions** method.
 
-[TO BE COMPLETED...]
+## Handling Parsing Errors
+Parsing errors like badly formatted values or missing required options can be captured as generic list of ParsingError type. Access this data requires that your target class inherits from the abstract CommandLineOptionsBase.
+
+```csharp
+class Options : CommandLineOptionsBase
+{
+}
+```
+
+This will let you 
+
+[TO BE CONTINUED...]
