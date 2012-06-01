@@ -18,7 +18,7 @@ In this sample the ``-p|--person-to-great`` option is mandatory. Omitting it wil
 
 When mapping a method with **HelpOption** the are only few constraint to respect. The method must be an instance method, it have to return a string and accept no parameters. The name can be the one that you prefer.
 
-## Using HelpText class
+## Using HelpText Class
 The **CommandLine.Text** namespace contains helper types to make easy the render of the help screen.
 
 ```csharp
