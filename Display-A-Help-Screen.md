@@ -57,7 +57,7 @@ class Options : CommandLineOptionsBase
 }
 ```
 
-This will let you access the protected member LastPostParsingState, defined as follows.
+This will let you access the protected member LastPostParsingState defined as PostParsingState. It follows complete object model.
 
 ```csharp
 public sealed class PostParsingState
