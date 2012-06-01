@@ -25,3 +25,4 @@ The command line input, read from the standard entry point as string array, is t
 * [Quickstart](wiki/Quickstart)
 * [Mapping Properties To Options](wiki/Mapping-Properties-To-Options)
 * [Display A Help Screen](wiki/Display-A-Help-Screen)
+* [Advanced Topics](wiki/Advanced-Topics)
