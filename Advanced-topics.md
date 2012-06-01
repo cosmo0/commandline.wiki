@@ -13,9 +13,12 @@ class Options {
 
 If your system use a dot as decimal separator and you type the following command line:
 
-```csharp
+```
 $ app -v 10,4
 ```
 
+the parsing process will fail.
+
+To force parsing 
 
 [TO BE CONTINUED...]
