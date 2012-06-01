@@ -107,4 +107,24 @@ class Options : CommandLineOptionsBase
 }
 ```
 
+## Automatic Building 
+Taking advantage of assembly attributes and recently added helpers you can build **HelpText** instance with one line of code.
+
+As first thing define attributes (usually in Properties/AssemblyInfo.cs):
+
+```csharp
+// from .NET class library
+[assembly: AssemblyTitle("yourapp")]
+[assembly: AssemblyCopyright("Copyright (C) 2012 Your Name")]
+[assembly: AssemblyInformationalVersionAttribute("1.0")]
+
+// from CommandLineParser.Text
+[assembly: AssemblyLicense(
+    "This is free software. You may redistribute copies of it under the terms of",
+    "the MIT License <http://www.opensource.org/licenses/mit-license.php>.")]
+[assembly: AssemblyUsage(
+    "Usage: YourApp -rMyData.in -wMyData.out --calculate",
+    "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
+```
+
 [TO BE CONTINUED...]
