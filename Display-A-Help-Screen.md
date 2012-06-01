@@ -84,4 +84,27 @@ public sealed class BadOptionInfo
 }
 ```
 
+The following snippet of code demonstrates how to report errors using **HelpText**:
+
+```csharp
+class Options : CommandLineOptionsBase
+{
+  [HelpOption]
+  public string GetUsage()
+  {
+    var help = new HelpText();
+    // ...
+    if (this.LastPostParsingState.Errors.Count > 0) {
+      var errors = help.RenderParsingErrorsText(this, 2); // indent with two spaces
+      if (!string.IsNullOrEmpty(errors)) {
+        help.AddPreOptionsLine(string.Concat(Environment.NewLine, "ERROR(S):"));
+        help.AddPreOptionsLine(errors);
+      }
+    }
+    // ...
+    return help;
+  }
+}
+```
+
 [TO BE CONTINUED...]
