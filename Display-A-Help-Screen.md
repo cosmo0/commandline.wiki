@@ -84,7 +84,7 @@ public sealed class BadOptionInfo
 }
 ```
 
-The following snippet of code demonstrates how to report errors using **HelpText**:
+The following snippet of code demonstrates how to report errors using **HelpText::RenderParsingErrorsText** for render the text block automatically:
 
 ```csharp
 class Options : CommandLineOptionsBase
