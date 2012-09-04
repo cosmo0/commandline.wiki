@@ -41,10 +41,10 @@ class Options
   public string InputFile { get; set; }
 
   [Option(null, "lenght", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
-  public int MaximumLenght { get; set; };
+  public int MaximumLenght { get; set; }
 
   [Option("v", null, HelpText = "Print details during execution.")]
-  public bool Verbose { get; set; };
+  public bool Verbose { get; set; }
 
   [HelpOption]
   public string GetUsage()
