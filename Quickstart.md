@@ -4,7 +4,7 @@ The instructions contained here will help you to use Command Line Parser Library
 Create a Console Application with Visual Studio and write this command at Package Manager Console:
 
 ```
-PM> Install-Package CommandLine
+PM> Install-Package CommandLineParser
 ```
 
 If you prefer source inclusion (as I recommend), follow these steps to get only required sources:
@@ -50,6 +50,7 @@ class Options
   public string GetUsage()
   {
     // this without using CommandLine.Text
+    //  or using HelpText.AutoBuild
     var usage = new StringBuilder();
     usage.AppendLine("Quickstart Application 1.0");
     usage.AppendLine("Read user manual for usage instructions...");
