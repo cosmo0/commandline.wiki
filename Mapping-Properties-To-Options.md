@@ -12,9 +12,9 @@ class Options
 }
 ```
 
-Everything passed to ``-p`` or ``--person-to-great`` option will be loaded into ``Options::PersonToGreat`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
+Everything passed to ``-p`` or ``--person-to-greet`` option will be loaded into ``Options::PersonToGreet`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
 
-Both ``app -p Jhonny`` and ``app --person-to-great Jhonny`` will be accepted.
+Both ``app -p Jhonny`` and ``app --person-to-greet Jhonny`` will be accepted.
 
 You can map without problems also enum and nullable values:
 
@@ -100,4 +100,4 @@ Typing the following at command line:
 $ app -p Someone Chair Table Pen
 ```
 
-the parser will collect the string "Someone" in ``Options::PersonToGreat`` and other values ("Chair", "Table" and "Pen") in ``Options::OtherStuff``.
+the parser will collect the string "Someone" in ``Options::PersonToGreet`` and other values ("Chair", "Table" and "Pen") in ``Options::OtherStuff``.
