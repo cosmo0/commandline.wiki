@@ -40,8 +40,8 @@ class Options
   [Option("i", "input", Required = true, HelpText = "Input file to read.")]
   public string InputFile { get; set; }
 
-  [Option(null, "lenght", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
-  public int MaximumLenght { get; set; }
+  [Option(null, "length", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
+  public int MaximumLength { get; set; }
 
   [Option("v", null, HelpText = "Print details during execution.")]
   public bool Verbose { get; set; }
@@ -64,11 +64,11 @@ An instance of this class will contain command line arguments read from **args[]
 Parsing rules are defined from various option attributes. According to this example following command line samples are allowed:
 
 ```
-QuickstartApp -iMyData.bin --lenght=150
+QuickstartApp -iMyData.bin --length=150
 
 QuickstartApp -i MyData.bin -v
 
-QuickstartApp -viMyData.bin --lenght 150
+QuickstartApp -viMyData.bin --length 150
 ```
 
 ## Parse Command Line
@@ -83,7 +83,7 @@ if (CommandLineParser.Default.ParseArguments(args, options))
     if (options.Verbose)
     {
         Console.WriteLine(options.InputFile);
-        Console.WriteLine(options.MaximumLenght);
+        Console.WriteLine(options.MaximumLength);
     }
     else
         Console.WriteLine("working ...");
