@@ -90,7 +90,7 @@ class Options
   public string PersonToGreet { get; set; }
 
   [ValueList(typeof(List<string>), MaximumElements = 2)]
-  public IList<string> OtherStuff { get; set; };
+  public IList<string> OtherStuff { get; set; }
 }
 ```
 
