@@ -126,3 +126,12 @@ From developer perspective you only need to know that if ``verb == null``, you h
 But if ``verb == "a-verb-command"``, you should print the help screen of sub options that belong to requested verb.
 
 Since ``HelpText::AutoBuild`` can do all the magic for you, take advantage of ``CommandLineParser::GetVerbOptionsInstanceByName`` static helper to identify the correct instance.
+
+The parser will pass ``null`` to master class ``GetUsage(string)`` also if the user requested the help index with:
+```
+$ git help
+```
+or the verb command if the user requested explicitly instructions on how to use a particular verb:
+```
+$ git help commit
+```
