@@ -61,11 +61,16 @@ if (CommandLineParser.Default.ParseArguments(args, options))
 {
     // if parsing succeeds the correct instance will be created
     // (if needed) and feeded with parsed values
-    if (args[0] == "commit") {
+    if (CommandLineParser.Default.WasVerbOptionInvoked("commit"))
+    {
       Console.WriteLine("do something with {0}", options.CommitVerb);
-    } else if(args[0] == "push") {
+    }
+    else if(CommandLineParser.Default.WasVerbOptionInvoked("push"))
+    {
       Console.WriteLine("do something with {0}", options.PushVerb);
-    } else if(args[0] == "tag") {
+    }
+    else if(CommandLineParser.Default.WasVerbOptionInvoked("tag"))
+    {
       Console.WriteLine("do something with {0}", options.TagVerb);
     }
     throw new InvalidOperation("if parsed succeed this code is unreachable!");
