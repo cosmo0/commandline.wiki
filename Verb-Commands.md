@@ -100,7 +100,7 @@ For this reason if you want the parser create a sub option class for you, just d
 
 or simply create the instance by your own, just do it. The parser will not try overwrite an existing instance.
 
-## Help Screen
+## Relation to Help Sub-System
 
 ``HelpText`` was updated to render verbs help index (to be honest only ``HelpText::AutoBuilder`` and related code was slightly modified, because it already allows you to print options without dashes). You do not need (and should not) define ``GetUsage`` for sub options.
 
