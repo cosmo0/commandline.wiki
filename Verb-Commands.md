@@ -72,7 +72,7 @@ if (CommandLineParser.Default.ParseArguments(args, options))
 }
 ```
 
-By design verbs can be specified only as first argument and they can't live side by side with ordinary options. If you have common options you can define it in a base class:
+By design verbs can be specified only as first argument, they can't live side by side with ordinary options and they are implicitly mutually exclusive. If you have common options you can define it in a base class:
 
 ```csharp
 abstract class CommonSubOptions
@@ -113,7 +113,6 @@ public string GetUsage(string verb)
 ```
 
 From developer perspective you only need to know that if ``verb == null``, you have to print the help index (an help screen that summarizes all verb commands).
+But if ``verb == "a-verb-command"``, you should print the help screen of sub options that belong to requested verb.
 
-But if ``verb == "a-verb-command"``, you should print the help screen of the requested verb.
-
-Since ``HelpText::AutoBuild`` can do all the magic for you, 
+Since ``HelpText::AutoBuild`` can do all the magic for you, take advantage of ``CommandLineParser::GetVerbOptionsInstanceByName`` static helper to identify the correct instance.
