@@ -9,6 +9,10 @@ class Options
 {
   [Option("p", "person-to-greet", DefaultValue="World")]
   public string PersonToGreet { get; set; }
+
+  // Version 1.9.4.91+, use char for shortname
+  [Option('f', "friend-to-greet", DefaultValue="Someone")]
+  public string FriendToGreet { get; set; }
 }
 ```
 
