@@ -134,3 +134,28 @@ return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErr
 ```
 
 As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
+
+## Remarks
+
+From Version 1.9.4.99 you no longer need depend on ```CommandLineOptionsBase```. Errors are loaded in derived class of ```IParserState``` defined as above:
+
+```csharp
+public interface IParserState
+{
+  IList<ParsingError> Errors { get; }
+}
+```
+
+To receive an instance linked to your options class, use  ```ParserStateAttribute ```:
+
+```csharp
+class Options
+{
+  [ParserState]
+  public IParserState LastParserState { get; set; }
+
+  // Remainder omitted
+}
+```
+
+```HelpText::AutoBuild``` will work as usual.
