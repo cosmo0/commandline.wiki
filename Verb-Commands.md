@@ -6,4 +6,4 @@ $ git push -u origin commit
 $ git tag -a tagname -m 'Tag Description'
 ```
 
-__commit__, __push__, and __tag_ are all verb commands. The options that follows are options ordinary, defined as specified in [Mapping Properties To Options](Mapping-Properties-To-Options).
+__commit__, __push__, and __tag_ are all verb commands. The options that follows are options ordinary, defined as specified in [Mapping Properties To Options](wiki/Mapping-Properties-To-Options).
