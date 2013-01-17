@@ -92,7 +92,12 @@ class CommitSubOptions : CommonSubOptions
 
 Since its inception this library was built around this founding philosophy: respect as much as possible developers programmer style. This the reason why ``CommandLineOptionsBase`` was removed, we did not want our base types propagating through your class hierarchies.
 
-For this reason if you want the parser create a sub option class for you, just define the class with a parameterless constructor. But if you want define different constructors, use object initializers, take advantage of IoC/DI frameworks, deserialize it from a persistence layer or simply create the instance by your own, just do it. The parser will not try overwrite an existing instance.
+For this reason if you want the parser create a sub option class for you, just define the class with a parameterless constructor. But if you want
+- define different constructors
+- use object initializers
+- take advantage of IoC/DI frameworks
+- deserialize it from a persistence layer
+or simply create the instance by your own, just do it. The parser will not try overwrite an existing instance.
 
 ## Help Screen
 
