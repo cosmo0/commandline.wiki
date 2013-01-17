@@ -85,7 +85,20 @@ if (CommandLineParser.Default.ParseArguments(args, options))
         Console.WriteLine(options.InputFile);
         Console.WriteLine(options.MaximumLength);
     }
-    else
+    elseFrom 1,
         Console.WriteLine("working ...");
+}
+```
+
+### Remarks
+From __Version 1.9.4.91__ public interface is changed. The short name is defined using ```System.Char```.
+
+```csharp
+class Options
+{
+  [Option('i', "input", Required = true, HelpText = "Input file to read.")]
+  public string InputFile { get; set; }
+
+  // Remainder omitted
 }
 ```
