@@ -90,7 +90,8 @@ if (CommandLineParser.Default.ParseArguments(args, options))
 }
 ```
 
-### Remarks
+## Remarks
+
 From __Version 1.9.4.91__ public interface is changed. The short name is defined using ```System.Char```.
 
 ```csharp
