@@ -97,6 +97,7 @@ For this reason if you want the parser create a sub option class for you, just d
 - use object initializers
 - take advantage of IoC/DI frameworks
 - deserialize it from a persistence layer
+
 or simply create the instance by your own, just do it. The parser will not try overwrite an existing instance.
 
 ## Help Screen
