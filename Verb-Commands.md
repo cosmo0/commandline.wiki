@@ -107,14 +107,18 @@ or simply create the instance by your own, just do it. The parser will not try o
 The parser will look in the master option class for method that accepts and returns a string marked with ``HelpVerbOptionAttribute``. Let's give a look at an example:
 
 ```csharp
-[HelpVerbOption]
-public string GetUsage(string verb)
+class Options
 {
-  bool found;
-  var instance = (CommandLineOptionsBase) CommandLineParser.GetVerbOptionsInstanceByName(verb, this, out found);
-  var verbsIndex = verb == null || !found;
-  var target = verbsIndex ? this : instance;
-  return HelpText.AutoBuild(target, current => HelpText.DefaultParsingErrorsHandler(target, current), verbsIndex);
+  // Remainder omitted
+  [HelpVerbOption]
+  public string GetUsage(string verb)
+  {
+    bool found;
+    var instance = (CommandLineOptionsBase) CommandLineParser.GetVerbOptionsInstanceByName(verb, this, out found);
+    var verbsIndex = verb == null || !found;
+    var target = verbsIndex ? this : instance;
+    return HelpText.AutoBuild(target, current => HelpText.DefaultParsingErrorsHandler(target, current), verbsIndex);
+  }
 }
 ```
 
