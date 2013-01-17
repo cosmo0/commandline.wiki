@@ -102,7 +102,7 @@ or simply create the instance by your own, just do it. The parser will not try o
 
 ## Help Screen
 
-``HelpText`` was updated to render verbs help index (to be honest only ``HelpText::AutoBuilder`` and related code was slightly modified, because it already allow you to print options without dashes). You do not need (and should not) define ``GetUsage`` for sub options.
+``HelpText`` was updated to render verbs help index (to be honest only ``HelpText::AutoBuilder`` and related code was slightly modified, because it already allows you to print options without dashes). You do not need (and should not) define ``GetUsage`` for sub options.
 
 The parser will look in the master option class for method that accepts and returns a string marked with ``HelpVerbOptionAttribute``. Let's give a look at an example:
 
