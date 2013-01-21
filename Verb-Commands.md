@@ -36,7 +36,7 @@ If the remainder were not omitted, ```XXXSubOptions::GetUsage()``` would not hav
 ```csharp
 class Options
 {
-  public OptionsWithVerbsHelp()
+  public Options()
   {
     // Since we create this instance the parser will not overwrite it
     CommitVerb = new CommitSubOptions {Patch = true};
