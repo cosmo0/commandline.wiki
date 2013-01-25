@@ -1,5 +1,5 @@
 ## Strict Parsing
-If your application cannot recover after a failed parsing, entrust strict parsing.
+If your application can not recover after a failed parsing, entrust strict parsing.
 ```csharp
 var options = new Options();
 // Parse in 'strict mode', success or quit
