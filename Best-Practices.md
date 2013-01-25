@@ -12,3 +12,17 @@ This feature is available from Version 1.9.4.107 beta as stated [here](https://g
 
 ## Map heterogeneous values correctly
 Before Version 1.9.4.201 beta all options non mapped with a short or long name could have been read with ``ValueListAttribute``.
+If values are of different type and you will handle these individually, embrace ``ValueOptionAttribute``.
+```csharp
+class Options
+{
+  [ValueOption]
+  public uint Count { get; set; }
+
+  [ValueOption]
+  public double? Size { get; set; }
+
+  [ValueOption]
+  public string Content { get; set; }
+}
+```
