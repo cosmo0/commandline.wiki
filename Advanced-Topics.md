@@ -25,5 +25,3 @@ If you want that parsing occurs with a particular culture, just set desired **Cu
 ```csharp
 Thread.CurrentThread.CurrentCulture = new CultureInfo("it-IT");
 ```
-
-[TO BE CONTINUED...]
