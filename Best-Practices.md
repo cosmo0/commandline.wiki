@@ -1,5 +1,5 @@
 ## Strict parsing
-If your application can not recover after a failed parsing, entrust strict parsing.
+If your application cannot recover after a failed parsing, entrust strict parsing.
 
 ```csharp
 var options = new Options();
@@ -31,4 +31,4 @@ class Options
 ```
 
 Values mapped with this attribute are mapped to properties respecting input and declaration order. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
-If input value can not be converted to target property, parsing will fail.
+If input value cannot be converted to target property, parsing will fail.
