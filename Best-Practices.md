@@ -30,5 +30,5 @@ class Options
 }
 ```
 
-Values mapped with this attribute are mapped to properties in declaration order. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
-
+Values mapped with this attribute are mapped to properties respecting input and declaration order. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
+If input value can not be converted to target property, parsing will fail.
