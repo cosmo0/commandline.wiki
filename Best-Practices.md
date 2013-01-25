@@ -8,3 +8,7 @@ if (CommandLineParser.Default.ParseArgumentsStrict(args, options))
   // Domain logic here
 }
 ```
+This feature is available from Version 1.9.4.107 beta as stated [here](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
+
+## Map heterogeneous values correctly
+Before Version 1.9.4.201 beta all options non mapped with a short or long name could have been read with ``ValueListAttribute``.
