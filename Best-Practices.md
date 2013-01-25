@@ -1,4 +1,4 @@
-## Strict Parsing
+## Strict parsing
 If your application can not recover after a failed parsing, entrust strict parsing.
 
 ```csharp
