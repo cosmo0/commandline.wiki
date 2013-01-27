@@ -8,7 +8,7 @@ $ git tag -a tagname -m 'Tag Description'
 
 __commit__, __push__, and __tag__ are all verb commands. The options that follows are options ordinary, defined as specified in [Mapping Properties To Options](Mapping-Properties-To-Options).
 
-## Define Model for Verbs and Options
+## Define Model For Verbs And Options
 
 To begin we will define three ordinary options class:
 
@@ -105,7 +105,7 @@ For this reason if you want the parser create a sub option class for you, just d
 
 or simply create the instance by your own, just do it. The parser will not try overwrite an existing instance.
 
-## Relations to Help Sub-System
+## Relations To Help Sub-System
 
 ``HelpText`` was updated to render verbs help index (to be honest only ``HelpText::AutoBuilder`` and related code was slightly modified, because it already allows you to print options without dashes). You do not need (and should not) define ``GetUsage`` for sub options.
 
