@@ -7,23 +7,24 @@ Create a Console Application with Visual Studio and write this command at Packag
 PM> Install-Package CommandLineParser
 ```
 
-If you prefer source inclusion (as I recommend), follow these steps to get only required sources:
+Please take note that if a _beta_ is not stable enough not be published on NuGet.
+If you prefer source inclusion, follow these steps to link a [git submodule](http://git-scm.com/book/en/Git-Tools-Submodules):
 
 ```
 $ cd to/your/project/folder
-$ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/CommandLine.cs
-$ wget https://github.com/gsscoder/commandline/raw/master/src/libcmdline/CommandLineText.cs
+$ mkdir lib && cd lib
+$ git submodule add git://github.com/gsscoder/commandline.git commandline
 ```
 
-To get all project tree:
+From your favorite IDE: 
+* Create a project called ``CommandLine``.
+* Link all sources from ``your/project/folder/lib/commandline/src/libcmdline`` (except the ones in ``Properties``).
+  * In Visual Studio when you add an existing file from the dialog choose ``Add as link``,
+  * In Mono Develop you can choose an equivalent option only when performing drag & drop.
 
-```
-$ git clone https://github.com/gsscoder/commandline.git CommandLine
-```
+If you've downloaded the binary package from [CodePlex](http://commandline.codeplex.com/), add a reference to CommandLine.dll binary using your preferred development environment.
 
-If you've downloaded the binary package from CodePlex, add a reference to CommandLine.dll binary using your preferred development environment.
-
-Now let your code view library's public types:
+Now let your code open library's namespaces:
 
 ```csharp
 using CommandLine;
@@ -37,13 +38,13 @@ Add a new class to your project. You could name it Options (or as you like more)
 ```csharp
 class Options
 {
-  [Option("i", "input", Required = true, HelpText = "Input file to read.")]
+  [Option('i', "input", Required = true, HelpText = "Input file to read.")]
   public string InputFile { get; set; }
 
-  [Option(null, "length", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
+  [Option("length", DefaultValue = -1, HelpText = "The maximum number of bytes to process.")]
   public int MaximumLength { get; set; }
 
-  [Option("v", null, HelpText = "Print details during execution.")]
+  [Option('v', null, HelpText = "Print details during execution.")]
   public bool Verbose { get; set; }
 
   [HelpOption]
