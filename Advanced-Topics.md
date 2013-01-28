@@ -25,3 +25,5 @@ If you want that parsing occurs with a particular culture, just set desired **Cu
 ```csharp
 Thread.CurrentThread.CurrentCulture = new CultureInfo("it-IT");
 ```
+
+Please note that this behavior can change in future versions. Parsing culture will be specified as part of parser settings.
