@@ -7,7 +7,7 @@ Now suppose you define a target class like this:
 
 ```csharp
 class Options {
-  [Option("v", "value")]
+  [Option('v', "value")]
   public double SomeValue { get; set; }
 }
 ```
