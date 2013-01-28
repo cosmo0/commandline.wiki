@@ -1,4 +1,4 @@
-## Strict parsing
+## Strict Parsing
 If your application cannot recover after a failed parsing, entrust strict parsing.
 
 ```csharp
@@ -12,7 +12,7 @@ if (CommandLineParser.Default.ParseArgumentsStrict(args, options))
 
 This feature is available from Version 1.9.4.107 beta as stated [here](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
 
-## Map heterogeneous values correctly
+## Map Heterogeneous Values
 Before Version 1.9.4.201 beta all options non mapped with a short or long name could have been read with ``ValueListAttribute``.
 If values are of different type and you will handle these individually, embrace ``ValueOptionAttribute``.
 
