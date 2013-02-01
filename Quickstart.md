@@ -1,5 +1,7 @@
 The instructions contained here will help you to use Command Line Parser Library in short time and with little effort.
 
+If you're already an user, please check changes to [Public API (https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
+
 ## Get It
 Create a Console Application with Visual Studio and write this command at Package Manager Console:
 
@@ -78,7 +80,7 @@ Now just invoke the parsing method and you're done!
 
 ```csharp
 var options = new Options();
-if (CommandLineParser.Default.ParseArguments(args, options))
+if (CommandLine.Parser.Default.ParseArguments(args, options))
 {
     // consume Options instance properties
     if (options.Verbose)
