@@ -4,7 +4,7 @@ If your application cannot recover after a failed parsing, entrust strict parsin
 ```csharp
 var options = new Options();
 // Parse in 'strict mode', success or quit
-if (CommandLineParser.Default.ParseArgumentsStrict(args, options))
+if (CommandLine.Parser.Default.ParseArgumentsStrict(args, options))
 {
   // Domain logic here
 }
