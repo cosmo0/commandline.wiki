@@ -57,7 +57,7 @@ Subsequent call to ```ParseArguments()``` occurs as usual:
 
 ```csharp
 var options = new Options();
-if (CommandLineParser.Default.ParseArguments(args, options))
+if (CommandLine.Parser.Default.ParseArguments(args, options))
 {
     // if parsing succeeds the correct instance will be created
     // (if needed) and feeded with parsed values
@@ -119,7 +119,7 @@ class Options
   public string GetUsage(string verb)
   {
     bool found;
-    var instance = CommandLineParser.GetVerbOptionsInstanceByName(verb, this, out found);
+    var instance = CommandLine.Parser.GetVerbOptionsInstanceByName(verb, this, out found);
     var verbsIndex = verb == null || !found;
     var target = verbsIndex ? this : instance;
     return HelpText.AutoBuild(target, current => HelpText.DefaultParsingErrorsHandler(target, current), verbsIndex);
@@ -130,7 +130,7 @@ class Options
 From developer perspective you only need to know that if ``verb == null``, you have to print the help index (an help screen that summarizes all verb commands).
 But if ``verb == "a-verb-command"``, you should print the help screen of sub options that belong to requested verb.
 
-Since ``HelpText::AutoBuild`` can do all the magic for you, take advantage of ``CommandLineParser::GetVerbOptionsInstanceByName`` static helper to identify the correct instance.
+Since ``HelpText::AutoBuild`` can do all the magic for you, take advantage of ``CommandLine.Parser::GetVerbOptionsInstanceByName`` static helper to identify the correct instance.
 
 The parser will pass ``null`` to master class ``GetUsage(string)`` also if the user requested the help index with:
 ```
