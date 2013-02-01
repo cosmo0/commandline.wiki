@@ -137,7 +137,7 @@ As previously stated the parser knows when to call **GetUsage** and **AutoBuild*
 
 ## Remarks
 
-From Version 1.9.4.99 you no longer need depend on ```CommandLineOptionsBase```. Errors are loaded in a derived class of ```IParserState``` defined as above:
+From Version __1.9.4.99__ you no longer need depend on ```CommandLineOptionsBase```. Errors are loaded in a derived class of ```IParserState``` defined as above:
 
 ```csharp
 public interface IParserState
