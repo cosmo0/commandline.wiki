@@ -2,7 +2,7 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 
 ## At glance
 * Library available via NuGet: ``Install-Package CommandLine``.
-* One line parsing using default singleton: ``CommandLineParser.Default.ParseArguments(...)``.
+* One line parsing using default singleton: ``Command.LineParser.Default.ParseArguments(...)``.
 
 ## Overview
 The command line input, read from the standard entry point as string array, is then pushed in an instance of a custom type decorated with library attributes (see [mock objects](https://github.com/gsscoder/commandline/tree/master/src/tests/Mocks) from test project as reference). You just create this class with one field for each option value you want to make persistent (and a special field for non-option values). Rules about command line options are engraved in your custom type from library attributes.
