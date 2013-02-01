@@ -107,4 +107,4 @@ class Options
 }
 ```
 
-From __Version 1.9.4.207__ following public types were renamed: ``CommandLineParser``, ``ICommandLineParser``, ``CommandLineParserSettings``, ``CommandLineParserException`` to ``Parser``, ``IParser``, ``ParserSettings``, ``ParserException``.
+From __Version 1.9.4.207__ following public types were renamed: ``ICommandLineParser``, ``CommandLineParser``, ``CommandLineParserSettings``, ``CommandLineParserException`` to ``IParser``, ``Parser``, ``ParserSettings``, ``ParserException``.
