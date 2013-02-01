@@ -10,6 +10,7 @@ The command line input, read from the standard entry point as string array, is t
 ## Consuming The Code
 * **Source Inclusion.** The project is entirely written in C# and is also thought to be included in another (C#) project.
 * **DLL Referencing.** Anyway you can reference the library as binary DLL file, consuming it from any .NET language.
+Check changes to [Public API](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
 
 ## Reason To Use
 1. Remove from each application the code specific for command line parsing.
