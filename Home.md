@@ -25,6 +25,7 @@ The command line input, read from the standard entry point as string array, is t
 * [Quickstart](wiki/Quickstart)
 * [Mapping Properties To Options](wiki/Mapping-Properties-To-Options)
 * [Display A Help Screen](wiki/Display-A-Help-Screen)
+* [Plug in Friendly Architecture](wiki/Plug-in-Friendly-Architecture)
 * [Verb Commands](wiki/Verb-Commands)
 * [Best Practices](wiki/Best-Practices)
 * [Advanced Topics](wiki/Advanced-Topics)
