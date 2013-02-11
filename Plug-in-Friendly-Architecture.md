@@ -68,7 +68,7 @@ if (parser.ParseArguments(args, appOptions)) {
   // Parsing succeds; plug-in arguments ignored,
   // we can load user plugin and proceed
 
-  if (appOptions.PlugInName.ToUpperInvariant() == “DROPTEMPTABLES”) {
+  if (appOptions.PlugInName.ToUpperInvariant() == "DROPTEMPTABLES") {
 
     // Loading specified plug-in
     var plugIn = PlugInManager.Load(appOptions.PlugInName);
@@ -79,7 +79,7 @@ if (parser.ParseArguments(args, appOptions)) {
       // we can perform plug-in related operations
 
       plugIn.ConfigureWith(dropTempTablesOptions);
-      Console.WriteLine(“Dropping DB tables ...“);
+      Console.WriteLine("Dropping DB tables ...");
       plugIn.DoJob();
     }
     // else if ...
