@@ -65,7 +65,7 @@ It follows a simplistic flow just to understand better this feature:
 ```csharp
 var appOptions = new AppOptions();
 if (parser.ParseArguments(args, appOptions)) {
-  // parsing succeds; plug-in arguments ignored,
+  // Parsing succeds; plug-in arguments ignored,
   // we can load user plugin and proceed
 
   if (appOptions.PlugInName.ToUpperInvariant() == “DROPTEMPTABLES”) {
@@ -75,7 +75,7 @@ if (parser.ParseArguments(args, appOptions)) {
     var dropTempTablesOptions = new DropTempTablesOptions();
 
     if (parser.ParseArguments(args, dropTempTablesOptions)) {
-      // parsing succeds; application arguments ignored,
+      // Parsing succeds; application arguments ignored,
       // we can perform plug-in related operations
 
       plugIn.ConfigureWith(dropTempTablesOptions);
