@@ -69,6 +69,8 @@ if (parser.ParseArguments(args, appOptions)) {
   // we can load user plugin and proceed
 
   if (appOptions.PlugInName.ToUpperInvariant() == “DROPTEMPTABLES”) {
+
+    // Loading specified plug-in
     var plugIn = PlugInManager.Load(appOptions.PlugInName);
     var dropTempTablesOptions = new DropTempTablesOptions();
 
