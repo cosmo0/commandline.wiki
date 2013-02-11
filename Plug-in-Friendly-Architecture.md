@@ -1,5 +1,5 @@
 The parser can be configured to ignore valid input and defer its processing to another part of the application you’re designing.
-This fits particularly well in a plug-in scenario.
+This fits particularly well in a **plug-in scenario**.
 
 Now suppose that your application define an option to allow loading of a particular plug-in:
 
@@ -22,7 +22,7 @@ $ coolapp --plugin dropTempTables TMP_A TMP_B --nobackup
 the parser has no knowledge of what came after the plug-in name (``dropTempTables`` in this case).
 The only thing it could be able to do is only to ensure whatever the input is lexically correct or not.
 
-Enabling The Behaviour
+# Enabling The Behaviour
 
 This behaviour is disabled by default and it also not available in the pre-built singleton. To enable it you must create the parser instance by your own.
 
