@@ -19,17 +19,19 @@ If values are of different type and you will handle these individually, embrace 
 ```csharp
 class Options
 {
-  [ValueOption]
+  [ValueOption(0)]
   public uint Count { get; set; }
 
-  [ValueOption]
+  [ValueOption(1)]
   public double? Size { get; set; }
 
-  [ValueOption]
+  [ValueOption(2)]
   public string Content { get; set; }
 }
 ```
 
-Values mapped with this attribute are mapped to properties respecting input and declaration order. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
+Values mapped with this attribute are mapped to properties correlating input and index order defined in constructor. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
 
 If input value cannot be converted to target property, parsing will fail.
+
+**Remarks:** at the moment if you omit the index the default is set to zero. The constructor without parameters is marked ``Obsolete`` and will be removed in the next stable.
