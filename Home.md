@@ -11,7 +11,7 @@ The command line input, read from the standard entry point as string array, is t
 * **Source Inclusion.** The project is entirely written in C# and is also thought to be included in another (C#) project.
 * **DLL Referencing.** Anyway you can reference the library as binary DLL file, consuming it from any .NET language.
 
-## Reason To Use
+## Benefits
 1. Remove from each application the code specific for command line parsing.
 2. Promote code reuse through a consistent, clear and easy to use API.
 3. The API is lightweight, has no external dependencies and is easy to integrate within an application.
