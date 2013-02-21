@@ -88,7 +88,7 @@ if (CommandLine.Parser.Default.ParseArguments(args, options))
         Console.WriteLine(options.InputFile);
         Console.WriteLine(options.MaximumLength);
     }
-    elseFrom 1,
+    else
         Console.WriteLine("working ...");
 }
 ```
