@@ -53,28 +53,29 @@ class Options
 }
 ```
 
-Subsequent call to ```ParseArguments()``` occurs as usual:
+Subsequent call to ```ParseArguments<T>()``` occurs as follows:
 
 ```csharp
+string invokedVerb;
+object invokedVerbInstance;
+
 var options = new Options();
-if (CommandLine.Parser.Default.ParseArguments(args, options))
+if (!CommandLine.Parser.Default.ParseArguments(args, options),
+  (verb, subOptions) =>
+  {
+    // if parsing succeeds the verb name and correct instance
+    // will be passed to onVerbCommand delegate (string,object)
+    invokedVerb = verb;
+    invokedVerbInstance = subOptions;
+  });
 {
-    // if parsing succeeds the correct instance will be created
-    // (if needed) and feeded with parsed values
-    if (CommandLineParser.Default.WasVerbOptionInvoked("commit"))
-    {
-      Console.WriteLine("do something with {0}", options.CommitVerb);
-    }
-    else if(CommandLineParser.Default.WasVerbOptionInvoked("push"))
-    {
-      Console.WriteLine("do something with {0}", options.PushVerb);
-    }
-    else if(CommandLineParser.Default.WasVerbOptionInvoked("tag"))
-    {
-      Console.WriteLine("do something with {0}", options.TagVerb);
-    }
-    throw new InvalidOperation("if parsed succeed this code is unreachable!");
+  Environment.Exit(CommandLine.Parser.DefaultExitCodeFail);
 }
+
+if (verb == "commit") {
+  var commitSubOptions = (CommitSubOptions)invokedVerbInstance;
+}
+// Remainder omitted
 ```
 
 By design verbs can be specified only as first argument, they can't live side by side with ordinary options and they are implicitly mutually exclusive. If you have common options you can define it in a base class:
@@ -118,19 +119,13 @@ class Options
   [HelpVerbOption]
   public string GetUsage(string verb)
   {
-    bool found;
-    var instance = CommandLine.Parser.GetVerbOptionsInstanceByName(verb, this, out found);
-    var verbsIndex = verb == null || !found;
-    var target = verbsIndex ? this : instance;
-    return HelpText.AutoBuild(target, current => HelpText.DefaultParsingErrorsHandler(target, current), verbsIndex);
+    return HelpText.AutoBuild(this, verb);
   }
 }
 ```
 
 From developer perspective you only need to know that if ``verb == null``, you have to print the help index (an help screen that summarizes all verb commands).
 But if ``verb == "a-verb-command"``, you should print the help screen of sub options that belong to requested verb.
-
-Since ``HelpText::AutoBuild`` can do all the magic for you, take advantage of ``CommandLine.Parser::GetVerbOptionsInstanceByName`` static helper to identify the correct instance.
 
 The parser will pass ``null`` to master class ``GetUsage(string)`` also if the user requested the help index with:
 ```
@@ -140,3 +135,5 @@ or the verb command if the user requested explicitly instructions on how to use 
 ```
 $ git help commit
 ```
+
+Anyway ``HelpText::AutoBuild(object,string)`` will take care of everything.
