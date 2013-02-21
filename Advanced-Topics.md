@@ -18,7 +18,7 @@ $ app -v 10,4
 
 the parsing process will fail.
 
-If you want that parsing occurs with a particular culture, just set desired **CultureInfo** in settings instance.
+If you want that parsing occurs with a particular culture, just set desired ``CultureInfo`` in settings instance.
 
 ```csharp
 var parser = new CommandLine.Parser(new ParserSetting{ ParsingCulture = new CultureInfo("it-IT") });
