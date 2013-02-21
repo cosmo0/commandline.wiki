@@ -1,5 +1,5 @@
 ## Multi-Culture Support
-The parser is culture-aware. The **args[]** array passed to **ParseArguments<T>(...)** is a string array, so when the parser loads data into target instance every string undergoes a conversion.
+The parser is culture-aware. The ``args[]`` array passed to ``ParseArguments<T>(...)`` is a string array, so when the parser loads data into target instance every string undergoes a conversion.
 
 Now suppose you define a target class like this:
 
