@@ -53,7 +53,7 @@ class Options
 }
 ```
 
-Subsequent call to ```ParseArguments<T>()``` occurs as follows:
+Subsequent call to ```ParseArguments()``` occurs as follows:
 
 ```csharp
 string invokedVerb;
