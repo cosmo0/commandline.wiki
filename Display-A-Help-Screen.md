@@ -49,20 +49,22 @@ In this example the method creates an HelpText instance, it uses secondary helpe
 Then it simply add text as a StringBuilder and with a single call (**AddOptions**) renders the options block. Every option attribute (except **ValueList**) inherits from BaseOptionAttribute and this type has a property named **HelpText**. And precisely the value of this property is used by **AddOptions** method.
 
 ## Handling Parsing Errors
-Parsing errors like badly formatted values or missing required options can be captured as generic list of ParsingError type. Access this data requires that your target class inherits from the abstract CommandLineOptionsBase.
+Parsing errors like badly formatted values or missing required options can be captured as generic list of ParsingError type. Access this data requires that your target class contains a property of type ``IParserState`` decored with ``ParserStateAttribute``.
 
 ```csharp
-class Options : CommandLineOptionsBase
+class Options
 {
+  [ParserState]
+  public IParserState LastParserState { get; set; }
 }
 ```
 
-This will let you access the protected member LastPostParsingState defined as PostParsingState. It follows complete object model.
+``IParserState`` is simply defined as:
 
 ```csharp
-public sealed class PostParsingState
+public interface IParserState
 {
-  public List<ParsingError> Errors { get; }
+  IList<ParsingError> Errors { get; }
 }
 
 public class ParsingError
@@ -87,14 +89,14 @@ public sealed class BadOptionInfo
 The following snippet of code demonstrates how to report errors using **HelpText::RenderParsingErrorsText** for render the text block automatically:
 
 ```csharp
-class Options : CommandLineOptionsBase
+class Options
 {
   [HelpOption]
   public string GetUsage()
   {
     var help = new HelpText();
     // ...
-    if (this.LastPostParsingState.Errors.Count > 0) {
+    if (this.LastParsingState.Errors.Count > 0) {
       var errors = help.RenderParsingErrorsText(this, 2); // indent with two spaces
       if (!string.IsNullOrEmpty(errors)) {
         help.AddPreOptionsLine(string.Concat(Environment.NewLine, "ERROR(S):"));
@@ -108,7 +110,7 @@ class Options : CommandLineOptionsBase
 ```
 
 ## Automatic Building 
-Taking advantage of assembly attributes and recently added helpers you can build **HelpText** instance with one line of code.
+Taking advantage of assembly attributes you can build **HelpText** instance with one line of code.
 
 As first thing define attributes (usually in Properties/AssemblyInfo.cs):
 
@@ -134,28 +136,3 @@ return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErr
 ```
 
 As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
-
-## Remarks
-
-From Version __1.9.4.99__ you no longer need depend on ```CommandLineOptionsBase```. Errors are loaded in a derived class of ```IParserState``` defined as above:
-
-```csharp
-public interface IParserState
-{
-  IList<ParsingError> Errors { get; }
-}
-```
-
-To receive an instance linked to your options class, apply to it the ```ParserStateAttribute```:
-
-```csharp
-class Options
-{
-  [ParserState]
-  public IParserState LastParserState { get; set; }
-
-  // Remainder omitted
-}
-```
-
-```HelpText::AutoBuild``` will work as usual.
