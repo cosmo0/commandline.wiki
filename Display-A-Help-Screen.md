@@ -136,3 +136,42 @@ return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErr
 ```
 
 As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
+
+## Localize Help Strings
+
+There's a quite (still now) undocumented feature that let you display words like _Required_ in your national language.
+
+There's an ``HelpText`` constructor overload that accept a:
+
+```csharp
+public abstract class BaseSentenceBuilder
+{
+  // Gets a string containing word 'option'.
+  public abstract string OptionWord { get; }
+
+  // Gets a string containing the word 'and'.
+  public abstract string AndWord { get; }
+
+  // Gets a string containing the sentence 'required option missing'.
+  public abstract string RequiredOptionMissingText { get; }
+
+  // Gets a string containing the sentence 'violates format'.
+  public abstract string ViolatesFormatText { get; }
+
+  // Gets a string containing the sentence 'violates mutual exclusiveness'.
+  public abstract string ViolatesMutualExclusivenessText { get; }
+
+  // Gets a string containing the error heading text.
+  public abstract string ErrorsHeadingText { get; }
+
+  // Don't care about this factory method.
+  public static BaseSentenceBuilder CreateBuiltIn()
+  {
+    return new EnglishSentenceBuilder();
+  }
+}
+```
+
+See the built-in sentence builder, the [English](https://github.com/gsscoder/commandline/blob/master/src/libcmdline/Text/EnglishSentenceBuilder.cs) one, to know how to implement one.
+
+**Remarks:** this was not documented because a replacement was scheduled but never done. It may be replaced using delegates (so I can worry of one hierarchy less.).
