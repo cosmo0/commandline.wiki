@@ -10,6 +10,8 @@ if (CommandLine.Parser.Default.ParseArgumentsStrict(args, options))
 }
 ```
 
+This is not only a better formalism. With _strict parsing_ you don't need to define any ``GetUsage(...)``, ``HelpText::AutoBuild(...)`` will be invoked for you. As for other features, if ``GetUsage(...)`` is defined the library will execute it.
+
 This feature is available from Version 1.9.4.107 beta as stated [here](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
 
 ## Map Heterogeneous Values
