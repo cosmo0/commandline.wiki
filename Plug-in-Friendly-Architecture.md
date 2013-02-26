@@ -26,16 +26,10 @@ The only thing it could be able to do is only to ensure whatever the input is le
 
 This behaviour is disabled by default and it also not available in the pre-built singleton. To enable it you must create the parser instance by your own.
 
-One way is to properly configure a ``ParserSettings`` instance and pass it to the parser constructor:
+One way is to properly configure a ``ParserSettings``:
 
 ```csharp
-var parser = new CommandLine.Parser(new ParserSettings { IgnoreUnknownArguments = true });
-```
-
-or use lambda expressions with new configurator type:
-
-```csharp
-var parser = new CommandLine.Parser(with => with.IgnoreUnknownArguments());
+var parser = new CommandLine.Parser(with => with.IgnoreUnknownArguments = true);
 ```
 
 Now you can safely invoke ``ParseArguments`` as always:
