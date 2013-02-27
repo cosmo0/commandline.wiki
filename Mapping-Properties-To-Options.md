@@ -105,3 +105,17 @@ $ app -p Someone Chair Table Pen
 ```
 
 the parser will collect the string "Someone" in ``Options::PersonToGreet`` and other values ("Chair", "Table" and "Pen") in ``Options::OtherStuff``.
+
+## Implicit Name
+
+Now if you use the ``Option`` parameter less constructor, the library infers it from the property name (and acquires in lower case).
+
+```csharp
+class Options {
+  [Option]
+  public bool Verbose { get; set; } // --verbose
+
+  [Option('q')]
+  public bool Quiet { get; set; }   // -q
+}
+```
