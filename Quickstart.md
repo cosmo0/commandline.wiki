@@ -92,19 +92,3 @@ if (CommandLine.Parser.Default.ParseArguments(args, options))
         Console.WriteLine("working ...");
 }
 ```
-
-## Remarks
-
-From __Version 1.9.4.91__ public interface is changed. The short name is defined using ```System.Char```.
-
-```csharp
-class Options
-{
-  [Option('i', "input", Required = true, HelpText = "Input file to read.")]
-  public string InputFile { get; set; }
-
-  // Remainder omitted
-}
-```
-
-From __Version 1.9.4.207__ following public types were renamed: ``ICommandLineParser``, ``CommandLineParser``, ``CommandLineParserSettings``, ``CommandLineParserException`` to ``IParser``, ``Parser``, ``ParserSettings``, ``ParserException``.
