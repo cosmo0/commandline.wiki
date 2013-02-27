@@ -14,7 +14,7 @@ class Options
   [Option(MutuallyExclusiveSet = "ftp")]
   public string FtpDirectory { get; set; }
 
-  [Option("MutuallyExclusiveSet" = "ftp")
+  [Option(MutuallyExclusiveSet = "ftp")
   public bool AnonymousLogin { get; set; }
 }
 ```
