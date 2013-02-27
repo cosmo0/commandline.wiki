@@ -7,6 +7,8 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 
 **This library provides _hassle free_ command line parsing with a constantly updated API since 2005.**
 
+This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Beta]].
+
 ## At glance
 * Library available via NuGet: ``Install-Package CommandLine``.
 * One line parsing using default singleton: ``CommandLine.Parser.Default.ParseArguments(...)``.
