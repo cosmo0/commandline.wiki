@@ -3,7 +3,7 @@ Mapping a method with **HelpOptionAttribute** will allow the parser to display a
 ```csharp
 class Options
 {
-  [Option("p", "person-to-greet", Required=true, HelpText="The person to greet.")]
+  [Option('p', "person-to-greet", Required=true, HelpText="The person to greet.")]
   public string PersonToGreet { get; set; }
 
   [HelpOption]
@@ -129,13 +129,15 @@ As first thing define attributes (usually in Properties/AssemblyInfo.cs):
     "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
 ```
 
-Now inside **Options::GetUsage** method just make this call:
+Now inside **Options::GetUsage** method just make call **AutoBuild** with a delegate used to format errors:
 
 ```csharp
 return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErrorsHandler(this, current));
 ```
 
 As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
+
+If you want write a custom delegate the signature is ``Action<HelpText>``. Please refer to the [built-in](https://github.com/gsscoder/commandline/blob/master/src/libcmdline/Text/HelpText.cs#L339) one for reference.
 
 ## Localize Help Strings
 
