@@ -12,7 +12,18 @@ if (CommandLine.Parser.Default.ParseArgumentsStrict(args, options))
 
 This is not only a better formalism. With _strict parsing_ you don't need to define any ``GetUsage(...)``, ``HelpText::AutoBuild(...)`` will be invoked for you. As for other features, if ``GetUsage(...)`` is defined the library will execute it.
 
-This feature is available from Version 1.9.4.107 beta as stated [here](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
+If your _failing logic_ differs from default, just use the overload that accepts an ``Action`` delegate:
+```csharp
+if (CommandLine.Parser.Default.ParseArgumentsStrict(args, options,
+  () => {
+    ProperlyDisposeYourResources((ex) => Log.Error(ex.Message));
+    Environment.Exit(-2);
+  }))
+{
+  // Domain logic here
+}
+```
+
 
 ## Map Heterogeneous Values
 Before Version 1.9.4.201 beta all options non mapped with a short or long name could have been read with ``ValueListAttribute``.
@@ -34,6 +45,4 @@ class Options
 
 Values mapped with this attribute are mapped to properties correlating input and index order defined in constructor. ``ValueOptionAttribute`` can live side by side with ``ValueListAttribute`` and takes precedence over the latter.
 
-If input value cannot be converted to target property, parsing will fail.
-
-**Remarks:** at the moment if you omit the index the default is set to zero. The constructor without parameters is marked ``Obsolete`` and will be removed in the next stable.
+If an input value cannot be converted to target property, parsing will fail.
