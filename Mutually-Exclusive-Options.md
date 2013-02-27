@@ -29,4 +29,4 @@ $ app --enablejavascript --documentroot ~/var/local/website
 $ app --anonymouslogin --enablejavascript
 ```
 
-If you've various sets and and each set contains a good number of options, It's better to structure you're application with [[Verb Commands]]
+If you've various sets and and each set contains a good number of options, It's better to structure you're application with [[Verb Commands]].
