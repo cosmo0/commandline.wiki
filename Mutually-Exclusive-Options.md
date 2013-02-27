@@ -19,7 +19,7 @@ class Options
 }
 ```
 
-you group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail.
+and group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail.
 
 ```
 ;; permitted
