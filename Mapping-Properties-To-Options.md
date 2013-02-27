@@ -7,11 +7,11 @@ Scalar values are mapped using **OptionAttribute** type. Let's define a string o
 ```csharp
 class Options
 {
-  [Option("p", "person-to-greet", DefaultValue="World")]
+  [Option('p', "person-to-greet", DefaultValue = "World")]
   public string PersonToGreet { get; set; }
 
   // Version 1.9.4.91+, use char for shortname
-  [Option('f', "friend-to-greet", DefaultValue="Someone")]
+  [Option('f', "friend-to-greet", DefaultValue = "Someone")]
   public string FriendToGreet { get; set; }
 }
 ```
@@ -20,7 +20,7 @@ Everything passed to ``-p`` or ``--person-to-greet`` option will be loaded into 
 
 Both ``app -p Jhonny`` and ``app --person-to-greet Jhonny`` will be accepted.
 
-You can map without problems also enum and nullable values:
+You can map without problems also enum (``System.Enum``) and nullable (``Nullabe<T>``) values:
 
 ```csharp
 enum GreetType
@@ -32,10 +32,10 @@ enum GreetType
 
 class Options
 {
-  [Option("g", "greet-type")]
+  [Option('g', "greet-type")]
   public GreetType SpecifiedGreetType { get; set; }
 
-  [Option("t", "times-to-greet")]
+  [Option('t', "times-to-greet")]
   public int? TimesToGreet { get; set; }
 }
 ```
@@ -48,12 +48,12 @@ To map an array you need to use **OptionArrayAttribute** type as in following sa
 ```csharp
 class Options
 {
-  [OptionArray("v", "values", DefaultValue=new double[] {.1, .2, .3})]
+  [OptionArray('v', "values", DefaultValue = new double[] {.1, .2, .3})]
   public double[] Temperatures { get; set; }
 }
 ```
 
-You can even specify a default when working with array. All values specified after an OptionArray will be loaded into the array.
+You can even specify a default when working with array. All values specified after an ``OptionArray`` will be loaded into the array.
 
 ```
 $ app -v 1.9 2.3 5.3 12.4 9.1334
@@ -67,12 +67,12 @@ Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
 ```
 
 ## Lists
-The **OptionListAttribute** allows you to explicitly manage a list of strings from command line. The following target class:
+The ``OptionListAttribute`` allows you to explicitly manage a list of strings from command line. The following target class:
 
 ```csharp
 class Options
 {
-  [OptionList("t", "tags")]
+  [OptionList('t', "tags")]
   public IList<string> Tags { get; set; }
 }
 ```
@@ -85,12 +85,12 @@ $ app -tpython:ruby
 $ app --tags nodejs:sinatra:nancyfx:fubumvc
 ```
 
-Lists are also used for capture all values not parsed as options. This job is done by **ValueListAttribute**.
+Lists are also used for capture all values not parsed as options. This job is done by ``ValueListAttribute``.
 
 ```csharp
 class Options
 {
-  [Option("p", "person-to-greet", DefaultValue="World")]
+  [Option('p', "person-to-greet", DefaultValue = "World")]
   public string PersonToGreet { get; set; }
 
   [ValueList(typeof(List<string>), MaximumElements = 2)]
