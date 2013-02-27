@@ -1,6 +1,7 @@
 ## Foundation
 * [[Quickstart]]
 * [[Mapping Properties To Options]]
+* [[Mutually Exclusive Options]]
 * [[Display A Help Screen]]
 
 ## Structural
