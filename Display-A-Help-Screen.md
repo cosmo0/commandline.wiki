@@ -16,10 +16,10 @@ class Options
 
 In this sample the ``-p|--person-to-great`` option is mandatory. Omitting it will cause the parser to display the string returned by ``Options::GetUsage()``.
 
-When mapping a method with **HelpOption** the are only few constraint to respect. The method must be an instance method, it have to return a string and accept no parameters. The name can be the one that you prefer.
+When mapping a method with ``HelpOption`` the are only few constraint to respect. The method must be an instance method, it have to return a string and accept no parameters. The name can be the one that you prefer.
 
 ## Using HelpText Class
-The **CommandLine.Text** namespace contains helper types to make easy the render of the help screen.
+The ``CommandLine.Text`` namespace contains helper types to make easy the render of the help screen.
 
 ```csharp
 class Options
@@ -46,10 +46,10 @@ class Options
 
 In this example the method creates an HelpText instance, it uses secondary helper types to specify heading and copyright informations and sets some preferences.
 
-Then it simply add text as a StringBuilder and with a single call (**AddOptions**) renders the options block. Every option attribute (except **ValueList**) inherits from BaseOptionAttribute and this type has a property named **HelpText**. And precisely the value of this property is used by **AddOptions** method.
+Then it simply add text as a ``StringBuilder`` and with a single call (``AddOptions``) renders the options block. Every option attribute (except ``ValueList``) inherits from ``BaseOptionAttribute`` and this type has a property named ``BaseOptionAttribute::HelpText`` and precisely the value of this property is used by ``AddOptions`` method.
 
 ## Handling Parsing Errors
-Parsing errors like badly formatted values or missing required options can be captured as generic list of ParsingError type. Access this data requires that your target class contains a property of type ``IParserState`` decored with ``ParserStateAttribute``.
+Parsing errors like badly formatted values or missing required options can be captured as generic list of ``ParsingError`` type. Access this data requires that your target class contains a property of type ``IParserState`` decored with ``ParserStateAttribute``.
 
 ```csharp
 class Options
@@ -86,7 +86,9 @@ public sealed class BadOptionInfo
 }
 ```
 
-The following snippet of code demonstrates how to report errors using **HelpText::RenderParsingErrorsText** for render the text block automatically:
+**Remarks:** you're not entitled to provide your own implementation of ``IParserState``. The library cames with a default implementation named ``ParserState`` with an internal constructor.
+
+The following snippet of code demonstrates how to report errors using ``HelpText::RenderParsingErrorsText`` for render the text block automatically:
 
 ```csharp
 class Options
@@ -110,7 +112,7 @@ class Options
 ```
 
 ## Automatic Building 
-Taking advantage of assembly attributes you can build **HelpText** instance with one line of code.
+Taking advantage of assembly attributes you can build ``HelpText`` instance with one line of code.
 
 As first thing define attributes (usually in Properties/AssemblyInfo.cs):
 
@@ -129,7 +131,9 @@ As first thing define attributes (usually in Properties/AssemblyInfo.cs):
     "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
 ```
 
-Now inside **Options::GetUsage** method just make call **AutoBuild** with a delegate used to format errors:
+**Remarks**: if you don't define this attributes the library will provide for you reasonable defaults.
+
+Now inside **Options::GetUsage** method just make call ``AutoBuild`` with a delegate, intended to format errors:
 
 ```csharp
 return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErrorsHandler(this, current));
