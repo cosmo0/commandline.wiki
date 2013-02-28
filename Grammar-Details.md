@@ -10,7 +10,7 @@ These conventions allow two kind of arguments, options and values:
 A short name is defined with a single character (in .NET context a ``System.Char``) and is invoked using single dash or hyphen:
 
 ```
-$ coolapp -f somevalue
+$ coolapp -f my.file
 ```
 
 But this is not the only valid syntax. When a short name is mapped to a ``System.Boolean``, you have just invoke or omit it.
@@ -23,4 +23,25 @@ With the previous example I say to ``coolapp`` to activate the option named `v`.
 
 ```
 $ coolapp
-``` 
+```
+
+Short options can be group, so that:
+
+```
+;; this is valid (omitting space between short options)
+$ coolapp -vf my.file
+
+;; and also this (omitting space between short option an its value)
+$ coolapp -vfmy.file
+```
+
+And what is not allowed?
+
+```
+$ coolapp -fv my.file
+```
+
+or any similar combination. Values are supplied by proximity and since ``v`` doesn't accept values, because is a boolean, in this case:
+* you're telling ``coolapp`` that the file is called ``v`` as the option
+* and ``my.file`` is left unbound
+
