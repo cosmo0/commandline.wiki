@@ -35,7 +35,7 @@ $ coolapp -vf my.file
 $ coolapp -vfmy.file
 ```
 
-Say I have `a`, 'b`, `c`, `d', `e` and the same `f` options:
+Say I have ``a``, ``b``, ``c``, ``d``, ``e`` and the same ``f`` options:
 
 ```
 ;; this is a valid syntax:
