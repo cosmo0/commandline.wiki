@@ -16,7 +16,42 @@ Since refactoring (both of main and test assemblies) is still not complete, I'm 
 # Public API
 The new version will be **oversimplified** in lot internal and external aspects. It will not be another library, just the same but better and even simpler to use (I hope!)
 
-[...uncomplete...]
+The new ``CommandLine.Parser`` class is defined as:
 
+```csharp
+class Parser
+{
+public T ParseArguments<T>(string[] args, Action onFail)
+  where T : new()
 
+public T ParseArguments<T>(string[] args, Action<string, object> onVerbCommand, Action onFail)
+  where T : new()
+}
+```
+
+As you can seed normal and strict parsing are converged.
+
+Here a common usage scenario without verbs:
+
+```csharp
+class Options {
+  [Option]
+  public bool Verbose { get; set; }
+
+  [Option]
+  public string FileName { get; set; }
+}
+
+var parser = new Parser(with => {
+  with.HelpWriter = Console.Error;
+  // allow you to skip the definition of GetUsage with AutoBuild
+  with.DynamicAutoBuild = true;
+})
+var options = parser.ParseArguments<Options>(args, () => Environment.Exit(-1));
+
+if (options.Verbose)
+{
+  Console.WriteLine("I'll modify {0}...", options.FileName);
+}
+```
 
