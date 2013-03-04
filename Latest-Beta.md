@@ -8,13 +8,13 @@ Curious? There's a development branch now, [develop-1.9.8-beta](https://github.c
 ## Current Status
 
 # Stability
-To my opinion the library in the development branch is quite stable. A good effort was put in internal refactoring with two common targets: increase stability, increase maintainability since new features are often requested.
+To my opinion the library in the development branch is quite stable. A good effort was put in internal refactoring with two common targets: increase stability and maintainability since new features are often requested.
 
 # Performance
-Since refactoring (both of main and test assemblies) is still not complete, I'm not concerned with performance. Just few numbers 172 tests (some data-driven): less than 6 secs; a single test with verb commands (two parsing passes): few milliseconds...
+Since refactoring (both of main and test assemblies) is still incomplete, I'm not concerned with performance. Just few numbers, 172 tests (some data-driven): less than 6 secs; a single test with verb commands (two parsing passes): few milliseconds...
 
 # Public API
-The new version will be **oversimplified** in lot internal and external aspects. It will not be another library, just the same but better and even simpler to use (I hope!)
+The new version will be **oversimplified** in various internal and external aspects. This will not lead to a brand new library, just the same but better and even simpler to use (I hope!).
 
 The new ``CommandLine.Parser`` class is defined as:
 
@@ -29,7 +29,7 @@ public T ParseArguments<T>(string[] args, Action<string, object> onVerbCommand, 
 }
 ```
 
-As you can seed normal and strict parsing are converged.
+As you can see normal and strict parsing are converged.
 
 Here a common usage scenario without verbs:
 
