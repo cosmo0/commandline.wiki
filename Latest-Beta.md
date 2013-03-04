@@ -47,11 +47,16 @@ var parser = new Parser(with => {
   // allow you to skip the definition of GetUsage with AutoBuild
   with.DynamicAutoBuild = true;
 })
+
 var options = parser.ParseArguments<Options>(args, () => Environment.Exit(-1));
 
+// here you can be confident that Option type is properly built up with parsed values
 if (options.Verbose)
 {
   Console.WriteLine("I'll modify {0}...", options.FileName);
 }
 ```
 
+The new convention of not supplying a prebuilt instance is applied also to verb commands parsing.
+
+If you want know more about what let to this, read [this issue](https://github.com/gsscoder/commandline/issues/59).
