@@ -60,3 +60,11 @@ if (options.Verbose)
 The new convention of not supplying a prebuilt instance is applied also to verb commands parsing.
 
 If you want know more about what let to this, read [this issue](https://github.com/gsscoder/commandline/issues/59).
+
+## Get It
+
+```
+$ git clone -b develop-1.9.8-beta https://github.com/gsscoder/commandline.git commandline-198beta
+```
+
+I've not time to check the rake script in this branch, the project will be always buildable from VisualStudio or MonoDevlop.
