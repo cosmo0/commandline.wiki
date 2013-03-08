@@ -10,5 +10,5 @@
 ## Roadmap
 1. Kernel refactoring.
 2. Tests refactoring
-  * Legacy test 
+* Legacy test 
  
