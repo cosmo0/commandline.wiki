@@ -17,7 +17,9 @@ _Some points could proceed in parallel._
 - Public API simplification (if needed, I'll further study on it).
 - FSharp-friendly Public API Façade (currently under analysis).
 
-You're opinion is welcome. If you want to say something that figures an enhancement or you want to undergo a feature request, please use [GitHub issues](https://github.com/gsscoder/commandline/issues?labels=enhancement&state=open) tab.
+## You...
+- You're opinion is welcome. If you want to say something that figures an enhancement or you want to undergo a feature request, please use [GitHub issues](https://github.com/gsscoder/commandline/issues?labels=enhancement&state=open) tab. Other wise see _Contacts_ section.
+- You can also ask me clarifications on __Roadmap steps__.
  
 ## Contacts
 - If it fits in a tweet, I'm there as [@gsscoder](https://twitter.com/gsscoder).
