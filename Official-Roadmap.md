@@ -9,10 +9,10 @@
 
 ## Roadmap
 _Some points could proceed in parallel._
-1. Kernel refactoring.
-2. Tests refactoring
+- Kernel refactoring.
+- Tests refactoring
  - Legacy test will became our functional tests.
  - A new test project will be created to test new kernel.
-3. Public API simplification (if needed, I'll further on it).
+- Public API simplification (if needed, I'll further on it).
  
  
