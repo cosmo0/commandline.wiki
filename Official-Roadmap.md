@@ -1,6 +1,6 @@
 ## Premise
 - Roadmap is not carved in the stone.
-- If something change, expect an update to this document too.
+- If something change, expect an updatFaçadee to this document too.
 
 ## Optional Reading
 - [[Latest Beta]] notes.
@@ -13,6 +13,12 @@ _Some points could proceed in parallel._
 - Tests refactoring
  - Legacy test will became our functional tests.
  - A new test project will be created to test new kernel.
-- Public API simplification (if needed, I'll further on it).
+- Implement [enhancements](https://github.com/gsscoder/commandline/issues?labels=enhancement&page=1&state=open).
+- Public API simplification (if needed, I'll further study on it).
+- FSharp-friendly Public API Façade (currently under analysis).
+
+You're opinion is welcome. If you want to say something that figures an enhancement or you want to undergo a feature request, please use [GitHub issues](https://github.com/gsscoder/commandline/issues?labels=enhancement&state=open) tab.
  
- 
+## Contacts
+- If it fits in a tweet, I'm there as [@gsscoder](https://twitter.com/gsscoder).
+- If it's too ``--verbose``, write to ``gsscoder AT gmail DOT com``; but please ping me via Twitter that you wrote an email.
