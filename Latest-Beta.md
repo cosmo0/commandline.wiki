@@ -7,6 +7,9 @@ Curious? There's a development branch now, [develop-1.9.8-beta](https://github.c
 
 ## Current Status
 
+# Warning
+At the moment heavy refactoring is occurring, the branch could also be in a not buildable state. **Until this warning disappear, all wrote below may not be valid.**
+
 # Stability
 To my opinion the library in the development branch is quite stable. A good effort was put in internal refactoring with two common targets: increase stability and maintainability since new features are often requested.
 
