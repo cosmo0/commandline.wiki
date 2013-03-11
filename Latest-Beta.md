@@ -8,7 +8,7 @@ Curious? There's a development branch now, [develop-1.9.8-beta](https://github.c
 ## Current Status
 
 # Warning
-At the moment heavy refactoring is occurring, the branch could also be in a not buildable state. **Until this warning disappear, all wrote below may not be valid.**
+At the moment heavy refactoring is occurring, the the latest feature branch (e.g. __kernel-refactXXX__) could also be in a not buildable state. __develop-1.9.8-beta instead will be buildable.__
 
 # Stability
 To my opinion the library in the development branch is quite stable. A good effort was put in internal refactoring with two common targets: increase stability and maintainability since new features are often requested.
