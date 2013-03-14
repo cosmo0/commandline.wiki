@@ -7,6 +7,11 @@ Curious? There's a development branch now, [develop-1.9.8-beta](https://github.c
 
 ## Current Status
 
+# Read this first
+- Since the development branch is in place, I'll not remove this page.
+- The development branch was abandoned as explained [here](https://github.com/gsscoder/commandline/issues/67).
+- _A new kernel is actively written_ (outside the repository) and will in the `master` branch as soon as possibile (it will be ``2.0.*``).
+
 # Warning
 At the moment heavy refactoring is occurring, the the latest feature branch (e.g. __kernel-refactXXX__) could also be in a not buildable state. __develop-1.9.8-beta instead will be buildable.__
 
