@@ -1,7 +1,8 @@
 ## History
 - I'm currently devoting most of my time left from ordinary job.
 - As some of you know this project was born _closed source_ as `mini-framework` for writing satellite command line tools as part of a greater suite; (most of these were executable used in scripts, dedicated host of specialized of `HttpListener`-based service and small *nix daemons runned using ).
-- It's turned to OSS with MIT License from few months after it was created as closed source.
+- It's turned to OSS with [MIT License](https://raw.github.com/gsscoder/commandline/master/doc/LICENSE) from few months after it was created in 2005 as closed source.
+- If you go to CodePlex, first site that hosted it, you can see [here](http://commandline.codeplex.com/releases/view/102590) the first release starting from ``1.2 Beta of Jun 30 2007`` (I don't remember but it's possible that those day I was used to removed older releases.
 
 ## Premise
 - Roadmap is not carved in the stone.
