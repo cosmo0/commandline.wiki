@@ -1,3 +1,8 @@
+## History
+- I'm currently devoting most of my time left from ordinary job.
+- As some of you know this project was born _closed source_ as `mini-framework` for writing satellite command line tools as part of a greater suite; (most of these were executable used in scripts, dedicated host of specialized of `HttpListener`-based service and small *nix daemons runned using ).
+- It's turned to OSS with MIT License from few months after it was created as closed source.
+
 ## Premise
 - Roadmap is not carved in the stone.
 - If something change, expect an update to this document too.
