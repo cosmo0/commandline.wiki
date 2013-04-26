@@ -1,9 +1,5 @@
-This page is currently a stub, since no beta version is currently available (on ``master`` branch).
+As you can see Version 2.0 is now released as __pre-release__.
 
-## Future Versions
-The founding principle for future evolution is **continuous simplification** for providing the better **API usage** experience to our developers.
+As soon as possible this page will be updated.
 
-## Current Status
-Version **2.0.x** will be an real break with the past:
-- the kernel is under completely rewrite for the convenience of supplying you a flexible and bug-free software
-- but don't be scared, façade with similar signature will be supplied to let you adapt gradually to the redesigned version
+For now, please refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
