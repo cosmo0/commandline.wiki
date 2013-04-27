@@ -44,5 +44,6 @@ class Options {
   [Value(2)]
   public DoubleValue { get; set; }
 }
+```
 
 __TODO: to complete__
