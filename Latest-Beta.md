@@ -40,7 +40,7 @@ class Options {
   public IEnumerable<string> StringSeq { get; set; }
 
   // all values captured by previous specifications,
-  // this value will never receive a value
+  // this property will never receive a value
   [Value(2)]
   public DoubleValue { get; set; }
 }
