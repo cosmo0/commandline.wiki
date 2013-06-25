@@ -28,7 +28,7 @@ If you've downloaded the binary package from [CodePlex](http://commandline.codep
 
 Now let your code open library's namespaces:
 
-```cs
+```csharp
 using CommandLine;
 using CommandLine.Text; // if you want text formatting helpers (recommended)
 ```
@@ -37,7 +37,7 @@ using CommandLine.Text; // if you want text formatting helpers (recommended)
 
 Add a new class to your project. You could name it Options (or as you like more).
 
-```cs
+```csharp
 class Options
 {
   [Option('i', "input", Required = true, HelpText = "Input file to read.")]
@@ -78,7 +78,7 @@ QuickstartApp -viMyData.bin --length 150
 
 Now just invoke the parsing method and you're done!
 
-```cs
+```csharp
 var options = new Options();
 if (CommandLine.Parser.Default.ParseArguments(args, options))
 {
