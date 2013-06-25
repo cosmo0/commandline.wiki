@@ -4,7 +4,7 @@ You can map almost any data type to command line option.
 ## Scalars
 Scalar values are mapped using **OptionAttribute** type. Let's define a string option.
 
-```cs
+```csharp
 class Options
 {
   [Option('p', "person-to-greet", DefaultValue = "World")]
@@ -22,7 +22,7 @@ Both ``app -p Jhonny`` and ``app --person-to-greet Jhonny`` will be accepted.
 
 You can map without problems also enum (``System.Enum``) and nullable (``Nullabe<T>``) values:
 
-```cs
+```csharp
 enum GreetType
 {
   Hello,
@@ -45,7 +45,7 @@ When specifying enum values, you don't need to respect case. Both ``app -g bye``
 ## Arrays
 To map an array you need to use **OptionArrayAttribute** type as in following sample:
 
-```cs
+```csharp
 class Options
 {
   [OptionArray('v', "values", DefaultValue = new double[] {.1, .2, .3})]
@@ -62,14 +62,14 @@ $ app --values 192.9 .3 1.23 .324 3.3323
 
 The parser is culture-sensitive. If you like to subordinate the parsing process to particular culture, just change the current thread culture:
 
-```cs
+```csharp
 Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
 ```
 
 ## Lists
 The ``OptionListAttribute`` allows you to explicitly manage a list of strings from command line. The following target class:
 
-```cs
+```csharp
 class Options
 {
   [OptionList('t', "tags")]
@@ -87,7 +87,7 @@ $ app --tags nodejs:sinatra:nancyfx:fubumvc
 
 Lists are also used for capture all values not parsed as options. This job is done by ``ValueListAttribute``.
 
-```cs
+```csharp
 class Options
 {
   [Option('p', "person-to-greet", DefaultValue = "World")]
@@ -110,7 +110,7 @@ the parser will collect the string "Someone" in ``Options::PersonToGreet`` and o
 
 Now if you use the ``Option`` parameter less constructor, the library infers it from the property name (and acquires in lower case).
 
-```cs
+```csharp
 class Options
 {
   [Option]
