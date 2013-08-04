@@ -46,4 +46,12 @@ class Options {
 }
 ```
 
+## Parsing
+Parsing is easy as writing one line of code:
+```csharp
+var result = Parser.Default.ParseArguments<Options>(args)
+```
+
+This is a basic scenario (without verbs); here we're using the default pre-built instance to parse input arguments using rules engraved in ``Options`` type (as described above).
+
 __TODO: to complete__
