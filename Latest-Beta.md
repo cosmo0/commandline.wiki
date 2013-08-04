@@ -54,4 +54,8 @@ var result = Parser.Default.ParseArguments<Options>(args)
 
 This is a basic scenario (without verbs); here we're using the default pre-built instance to parse input arguments using rules engraved in ``Options`` type (as described above).
 
+The ``result`` variable (here defined used implicit typing) is of type ``ParserResult<T>`` or better ``ParserResult<Options>`` in this specific case.
+
+``ParserResult<T>`` is a monadic type that exposes an instance of ``T`` through its ``Value`` property. When its ``Errors`` sequence (``IEnumerable<Error>``) is empty, than ``Value`` is properly loaded with parsed values.
+
 __TODO: to complete__
