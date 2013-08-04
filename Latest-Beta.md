@@ -58,4 +58,6 @@ The ``result`` variable (here defined used implicit typing) is of type ``ParserR
 
 ``ParserResult<T>`` is a monadic type that exposes an instance of ``T`` through its ``Value`` property. When its ``Errors`` sequence (``IEnumerable<Error>``) is empty, than ``Value`` is properly loaded with parsed values.
 
+Even if it's possible examine the errors sequence, it's recommended quit with appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to ``Console.Error``.
+
 __TODO: to complete__
