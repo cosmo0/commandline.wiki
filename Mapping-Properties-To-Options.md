@@ -16,7 +16,7 @@ class Options
 }
 ```
 
-Everything passed to ``-p`` or ``--person-to-greet`` option will be loaded into ``Options::PersonToGreet`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
+Everything passed to the ``-p`` or ``--person-to-greet`` option will be loaded into the ``Options::PersonToGreet`` instance property. This option is not required (default ``Required = false``), so if not specified the property will contain the string "World".
 
 Both ``app -p Jhonny`` and ``app --person-to-greet Jhonny`` will be accepted.
 
