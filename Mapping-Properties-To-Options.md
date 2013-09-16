@@ -43,7 +43,7 @@ class Options
 When specifying enum values, you don't need to respect case. Both ``app -g bye`` and ``app --greet-type REGARDS`` are allowed.
 
 ## Arrays
-To map an array you need to use **OptionArrayAttribute** type as in following sample:
+To map an array you need to use the **OptionArrayAttribute** type as in following sample:
 
 ```csharp
 class Options
@@ -53,14 +53,14 @@ class Options
 }
 ```
 
-You can even specify a default when working with array. All values specified after an ``OptionArray`` will be loaded into the array.
+You can even specify a default when working with an array. All values specified after an ``OptionArray`` will be loaded into the array.
 
 ```
 $ app -v 1.9 2.3 5.3 12.4 9.1334
 $ app --values 192.9 .3 1.23 .324 3.3323
 ```
 
-The parser is culture-sensitive. If you like to subordinate the parsing process to particular culture, just change the current thread culture:
+The parser is culture-sensitive. If you would like to subordinate the parsing process to a particular culture, just change the current thread culture:
 
 ```csharp
 Thread.CurrentThread.CurrentCulture = new CultureInfo("en-US");
@@ -85,7 +85,7 @@ $ app -tpython:ruby
 $ app --tags nodejs:sinatra:nancyfx:fubumvc
 ```
 
-Lists are also used for capture all values not parsed as options. This job is done by ``ValueListAttribute``.
+Lists are also used to capture all values not parsed as options. This job is done by ``ValueListAttribute``.
 
 ```csharp
 class Options
@@ -108,7 +108,7 @@ the parser will collect the string "Someone" in ``Options::PersonToGreet`` and o
 
 ## Implicit Name
 
-Now if you use the ``Option`` parameter less constructor, the library infers it from the property name (and acquires in lower case).
+Now if you use the ``Option`` parameterless constructor, the library infers it from the property name (and acquires in lower case).
 
 ```csharp
 class Options
