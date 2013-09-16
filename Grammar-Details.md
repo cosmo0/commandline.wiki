@@ -2,7 +2,7 @@ If you're not familiar with *nix command line environment, you should know that 
 
 You may want read also this Wikipedia [article](http://en.wikipedia.org/wiki/Getopt).
 
-These conventions allow two kind of arguments, options and values:
+These conventions allow two kinds of arguments, options and values:
 * values can be or not be bound to options.
 * options can be defined with short name, long name or both.
 
@@ -25,7 +25,7 @@ With the previous example I say ``coolapp`` to activate the option named `v`. To
 $ coolapp
 ```
 
-Short options can be group, so that:
+Short options can be grouped, so that:
 
 ```
 ;; this is valid (omitting space between short options)
@@ -63,7 +63,7 @@ $ coolapp --file script.sql
 $ coolapp --file=script.sql
 ```
 
-When invoked with short options, you've to supply proper spacing.
+When invoked with short options, you have to supply proper spacing.
 
 ```
 ;; this is not allowed
