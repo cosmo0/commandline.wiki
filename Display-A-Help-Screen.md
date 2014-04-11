@@ -97,14 +97,19 @@ class Options
   public string GetUsage()
   {
     var help = new HelpText();
+
     // ...
-    if (this.LastParsingState.Errors.Count > 0) {
+    if (this.LastParserState.Errors.Any())
+    {
       var errors = help.RenderParsingErrorsText(this, 2); // indent with two spaces
-      if (!string.IsNullOrEmpty(errors)) {
+
+      if (!string.IsNullOrEmpty(errors))
+      {
         help.AddPreOptionsLine(string.Concat(Environment.NewLine, "ERROR(S):"));
         help.AddPreOptionsLine(errors);
       }
     }
+
     // ...
     return help;
   }
