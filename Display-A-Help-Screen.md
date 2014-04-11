@@ -37,7 +37,7 @@ class Options
       AddDashesToOption = true
     };
     help.AddPreOptionsLine("<<license details here.>>");
-    help.AddPreOptionsLine("Usage: app -pSomeone");
+    help.AddPreOptionsLine("Usage: app -p Someone");
     help.AddOptions(this);
     return help;
   }
@@ -86,7 +86,7 @@ public sealed class BadOptionInfo
 }
 ```
 
-**Remarks:** you're not entitled to provide your own implementation of ``IParserState``. The library cames with a default implementation named ``ParserState`` with an internal constructor.
+**Remarks:** you're not entitled to provide your own implementation of ``IParserState``. The library comes with a default implementation named ``ParserState`` with an internal constructor.
 
 The following snippet of code demonstrates how to report errors using ``HelpText::RenderParsingErrorsText`` for render the text block automatically:
 
