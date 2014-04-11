@@ -32,7 +32,7 @@ class Options
   {
     var help = new HelpText {
       Heading = new HeadingInfo("<<app title>>", "<<app version>>"),
-      Copyright = new CopyrightInfo("<<app author>>", 2012),
+      Copyright = new CopyrightInfo("<<app author>>", 2014),
       AdditionalNewLineAfterOption = true,
       AddDashesToOption = true
     };
@@ -117,14 +117,14 @@ class Options
 ```
 
 ## Automatic Building 
-Taking advantage of assembly attributes you can build ``HelpText`` instance with one line of code.
+By taking advantage of assembly attributes you can build ``HelpText`` instance with one line of code.
 
-As first thing define attributes (usually in Properties/AssemblyInfo.cs):
+Define the following attributes (usually in Properties/AssemblyInfo.cs):
 
 ```csharp
 // from .NET class library
 [assembly: AssemblyTitle("yourapp")]
-[assembly: AssemblyCopyright("Copyright (C) 2012 Your Name")]
+[assembly: AssemblyCopyright("Copyright (C) 2014 Your Name")]
 [assembly: AssemblyInformationalVersionAttribute("1.0")]
 
 // from CommandLineParser.Text
@@ -136,7 +136,7 @@ As first thing define attributes (usually in Properties/AssemblyInfo.cs):
     "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
 ```
 
-**Remarks**: if you don't define this attributes the library will provide for you reasonable defaults.
+**Remarks**: if you don't define these attributes the library will provide for you reasonable defaults.
 
 Now inside **Options::GetUsage** method just make call ``AutoBuild`` with a delegate, intended to format errors:
 
