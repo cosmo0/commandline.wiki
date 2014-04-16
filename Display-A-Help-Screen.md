@@ -136,7 +136,7 @@ Define the following attributes (usually in Properties/AssemblyInfo.cs):
     "       YourApp -rMyData.in -i -j9.7 file0.def file1.def")]
 ```
 
-**Remarks**: if you don't define these attributes the library will provide for you reasonable defaults.
+**Remarks**: if you don't define these attributes the library will provide reasonable defaults for you.
 
 Now inside **Options::GetUsage** method just make call ``AutoBuild`` with a delegate, intended to format errors:
 
