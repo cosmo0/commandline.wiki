@@ -1,4 +1,4 @@
-You can define options that belong to set that are mutually exclusive. Suppose you've an utility that for both web and ftp servers.
+You can define options as belonging to a set that is mutually exclusive. Consider an imaginary application that can act as either a web or ftp server, but not both at the same time.
 
 Defining the options class as follows:
 
