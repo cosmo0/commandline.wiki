@@ -2,14 +2,17 @@ The instructions contained here will help you to use Command Line Parser Library
 
 If you're already an user of the library, please check changes to [Public API](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
 
-## Get It
+## Get it
 Create a Console Application with Visual Studio and write this command at Package Manager Console:
 
 ```
-PM> Install-Package CommandLineParser
+PM> Install-Package CommandLineParser19
+```
+or
+```
+PM> Install-Package CommandLineParser20
 ```
 
-Please take note that if a _beta_ is not stable enough not be published on NuGet.
 If you prefer source inclusion, follow these steps to link a [git submodule](http://git-scm.com/book/en/Git-Tools-Submodules):
 
 ```
@@ -18,13 +21,10 @@ $ mkdir lib && cd lib
 $ git submodule add git://github.com/gsscoder/commandline.git commandline
 ```
 
-From your favorite IDE: 
-* Create a project called ``CommandLine``.
-* Link all sources from ``your/project/folder/lib/commandline/src/libcmdline`` (except the ones in ``Properties``).
-  * In Visual Studio when you add an existing file from the dialog choose ``Add as link``,
-  * In Mono Develop you can choose an equivalent option only when performing drag & drop.
+You can even add the project as an external in SVN using the GitHub SVN "converter".
 
-If you've downloaded the binary package from [CodePlex](http://commandline.codeplex.com/), add a reference to CommandLine.dll binary using your preferred development environment.
+
+## Use it
 
 Now let your code open library's namespaces:
 
@@ -33,9 +33,9 @@ using CommandLine;
 using CommandLine.Text; // if you want text formatting helpers (recommended)
 ```
 
-## Type For Parsing Target
+### Parsing target
 
-Add a new class to your project. You could name it Options (or as you like more).
+Add a new class to your project. You could name it Options (or anything, really).
 
 ```csharp
 class Options
@@ -62,21 +62,19 @@ class Options
 }
 ```
 
-An instance of this class will contain command line arguments read from **args[]** array of the application's entry point.
+An instance of this class will contain command line arguments read from the **args[]** array of the application's entry point.
 
-Parsing rules are defined from various option attributes. According to this example following command line samples are allowed:
+Parsing rules are defined from various option attributes. This example allows the following commands, among others:
 
 ```
 QuickstartApp -iMyData.bin --length=150
-
 QuickstartApp -i MyData.bin -v
-
 QuickstartApp -viMyData.bin --length 150
 ```
 
-## Parse Command Line
+### Parse command line
 
-Now just invoke the parsing method and you're done!
+Now just invoke the parsing method in your `Program.cs` and you're done!
 
 ```csharp
 var options = new Options();
@@ -89,6 +87,8 @@ if (CommandLine.Parser.Default.ParseArguments(args, options))
         Console.WriteLine(options.MaximumLength);
     }
     else
+    {
         Console.WriteLine("working ...");
+    }
 }
 ```

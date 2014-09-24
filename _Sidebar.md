@@ -3,7 +3,6 @@
 * [[Grammar Details]]
 
 ## Foundation
-* [[Quickstart]]
 * [[Mapping Properties To Options]]
 * [[Mutually Exclusive Options]]
 * [[Display A Help Screen]]
@@ -17,5 +16,5 @@
 * [[Advanced Topics]]
 
 ## Project
-* [[Latest Beta]]
+* [[Latest Beta]] (version 2.0)
 * [[Official Roadmap]]

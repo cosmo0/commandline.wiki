@@ -1,4 +1,4 @@
-From __Version 1.9.4.91__ you get the opportunity to define a syntax similar to git or other popular command line tools.
+Since version 1.9.4.91, you get the opportunity to define a syntax similar to git or other popular command line tools.
 
 ```
 $ git commit -a
