@@ -1,6 +1,6 @@
-As you can see Version 2.0 is now released.
+Version 2.0 beta is now released.
 
-As first a suggest you to refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
+At first I suggest you to refer to the [unit tests](https://github.com/cosmo0/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class to check how it's used.
 
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
