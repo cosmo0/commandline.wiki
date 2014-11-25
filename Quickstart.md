@@ -1,7 +1,5 @@
 The instructions contained here will help you to use Command Line Parser Library in short time and with little effort.
 
-If you're already an user of the library, please check changes to [Public API](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
-
 ## Get it
 Create a Console Application with Visual Studio and write this command at Package Manager Console:
 
