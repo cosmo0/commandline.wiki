@@ -20,7 +20,7 @@ Everything passed to the ``-p`` or ``--person-to-greet`` option will be loaded i
 
 Both ``app -p Jhonny`` and ``app --person-to-greet Jhonny`` will be accepted.
 
-You can map without problems also enum (``System.Enum``) and nullable (``Nullabe<T>``) values:
+You can also map without problems enum (``System.Enum``) and nullable (``Nullabe<T>``) values:
 
 ```csharp
 enum GreetType
